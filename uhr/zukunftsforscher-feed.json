@@ -1,62 +1,54 @@
 {
-  "datum": "2026-11-20",
+  "datum": "2026-11-24",
   "index": 86,
   "uhrzeit": "23:52",
-  "trend": "steigend",
+  "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "Gen Z rückt ins Management – 58 Prozent wünschen sich einen Mentor, nur 25 Prozent haben einen.",
-    "befund": "Gen Z stellt in den USA 24 Prozent der Erwerbspersonen und 12 Prozent der Manager; 2027 überholt sie die Boomer im Management. 67 Prozent sind offen für einen Jobwechsel. Zugleich wollen nur 18 Prozent der Gen Z ihre KI-Fähigkeiten ausbauen – deutlich weniger als Millennials (36), Gen X (46) und Boomer (43).",
-    "fuehrungsimplikation": "Die nächste Führungsgeneration kommt schneller als gedacht – und sie kommt nicht automatisch KI-kompetent. Bindung entsteht hier über Lernen und Begleitung, nicht über Benefits. Führung skaliert deshalb Mentoring, auch umgekehrt: Junge bringen Perspektive, Erfahrene Urteilskraft im Umgang mit KI. Lernpfade nach Motivation statt nach Alter planen. Frage für diese Woche: Wer in Ihrem Team führt bald selbst – und wer begleitet diese Person heute?",
-    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
-    "quelle": "Indeed Hiring Lab, 18.11.2026 · Seramount/NORC, 19.11.2026"
+    "titel": "Die KI-Angst dreht: 48 Prozent fürchten, für zu wenig KI-Nutzung beurteilt zu werden.",
+    "befund": "In einer weltweiten Befragung von 3.001 Fachkräften sorgen sich 48 Prozent, man könnte sie für zu wenig KI-Nutzung bewerten – nur 20 Prozent fürchten Kritik, weil sie KI nutzen. Wer geschult ist, nutzt KI weit häufiger: 93 gegenüber 50 Prozent. Zugleich fürchten 27 Prozent der US-Beschäftigten, Technologie mache ihren Job überflüssig.",
+    "fuehrungsimplikation": "Aus „KI nimmt meinen Job“ wird „Ich bin nicht schnell genug“. Das ist ein Führungsthema, kein Technikthema. Druck zur KI-Nutzung ohne Befähigung erzeugt Schein-Nutzung und stille Angst. Führung sagt klar, wo KI Wert schafft und wofür gewonnene Zeit genutzt wird, schafft Zeit zum Lernen und macht Fehler beim Ausprobieren besprechbar. Frage für diese Woche: Woran merkt Ihr Team, dass gutes Urteil mehr zählt als die Zahl der KI-Anfragen?",
+    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
+    "quelle": "LSE Inclusion Initiative/Protiviti, 17.11.2026 · Gallup, 15.09.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
       "wert": 97,
-      "delta": 3,
+      "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "RFE/RL, 19.11.2026",
-      "befund": "Erhöht, gehalten. Das erste Dreiertreffen von Trump, Xi und Putin in Shenzhen endet mit einer vagen Erklärung: Ein Atomkrieg sei nicht zu gewinnen, zu nuklearen Risiken soll es Dialog geben – konkrete Zusagen fehlen. Ukraine und Europa saßen nicht am Tisch. Führung plant mit offenen Gesprächskanälen, aber ohne Deal als Planungsgrundlage."
+      "befund": "Erhöht, unverändert. Großmächte reden miteinander, ohne verbindlich zu vereinbaren: Das Dreiertreffen in Shenzhen endete mit einer vagen Erklärung zu nuklearen Risiken, Europa und die Ukraine saßen nicht am Tisch. Führung plant mit offenen Gesprächskanälen, aber ohne Deal als Planungsgrundlage – Szenarien statt Prognosen."
     },
     {
       "name": "Ängstlich",
-      "wert": 98,
-      "delta": 2,
+      "wert": 99,
+      "delta": 1,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Gallup, 09./15.09.2026 · StockTitan, 19.11.2026",
-      "befund": "Leicht gestiegen. 27 Prozent der US-Beschäftigten fürchten, Technologie mache ihren Job bald überflüssig – ein Höchstwert, bei 18- bis 44-Jährigen 34 Prozent. Am Kapitalmarkt wächst die Nervosität: Der Volatilitätsindex VIX näherte sich am 19.11. der Marke 29. Wo Beschäftigte Respekt und Fürsorge erleben, ist die Sorge um 6 bis 7 Punkte geringer."
+      "quelle": "LSE/Protiviti, 17.11.2026 · Gallup, 15.09.2026",
+      "befund": "Leicht gestiegen. Die Angst verschiebt sich: 48 Prozent der Beschäftigten weltweit fürchten, für zu wenig KI-Nutzung beurteilt zu werden. In den USA sorgen sich 27 Prozent, Technologie mache ihren Job überflüssig – ein Höchstwert. Wo Beschäftigte Respekt und Fürsorge erleben, ist diese Sorge messbar geringer."
     },
     {
       "name": "Nichtlinear",
       "wert": 97,
-      "delta": -1,
+      "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "StockTitan, 19.11.2026",
-      "befund": "Sehr hoch. Rekord und Rückschlag am selben Tag: Nvidia verliert nach einem Rekordquartal 3,3 Prozent, der S&P-500-Fonds SPY 1,96 Prozent. Die Anthropic-Aktie startet bei 111,50 US-Dollar und schließt bei 97,17 – 17 Prozent über dem Ausgabepreis von 83. Führung plant KI-Anbieter als Lieferantenrisiko: mehrere Anbieter, Ausstiegsklauseln, Kosten pro Aufgabe."
+      "quelle": "Barchart/Nasdaq, 18.11.2026 · StockTitan, 19.11.2026",
+      "befund": "Sehr hoch, unverändert. Rekordzahlen schützen nicht mehr: Nvidia meldet 115,8 Milliarden US-Dollar Quartalsumsatz und schließt dennoch im Minus; KI- und Chipwerte ziehen die Märkte nach unten. Der Markt fragt nicht mehr, ob KI wirkt, sondern ob sie sich rechnet. Führung bindet KI-Budgets an nachweisbaren Nutzen."
     },
     {
       "name": "Unbegreiflich",
       "wert": 52,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "RFE/RL · StockTitan, 19.11.2026",
-      "befund": "Leicht gestiegen. Kanal ohne Inhalt, Rekord ohne Vertrauen: Großmächte reden, ohne zu vereinbaren; Märkte strafen Rekordzahlen ab. Die üblichen Deutungsmuster greifen schlechter. Orientierung heißt: Signale von Substanz trennen, eigene Annahmen offenlegen und regelmäßig prüfen."
+      "quelle": "Barchart/Nasdaq · RFE/RL, 18./19.11.2026",
+      "befund": "Unverändert. Rekord ohne Vertrauen, Gespräch ohne Ergebnis: Die gewohnten Deutungsmuster greifen schlechter. Orientierung heißt, Signale von Substanz zu trennen, eigene Annahmen offenzulegen und regelmäßig zu prüfen."
     }
   ],
   "quellen": [
     {
-      "titel": "Indeed Hiring Lab: Gen Z at Work (18.11.2026)",
-      "url": "https://hiringlab.indeed.com/2026/11/18/gen-z-at-work/"
-    },
-    {
-      "titel": "Seramount: Gen Z Employees Are Least Likely to Use AI at Work (19.11.2026)",
-      "url": "https://www.globenewswire.com/news-release/2026/11/19/3406523/0/en/seramount-finds-gen-z-employees-are-least-likely-to-use-ai-at-work.html"
-    },
-    {
-      "titel": "RFE/RL: 4 Takeaways From The Trilateral Summit (19.11.2026)",
-      "url": "https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html"
+      "titel": "Protiviti/LSE: AI at Work – 48% of Employees Worry They Will Be Judged for Not Using AI Enough (17.11.2026)",
+      "url": "https://www.protiviti.com/us-en/press-release-ai-at-work-lse-protiviti-research"
     },
     {
       "titel": "Gallup: More U.S. Workers Fear Losing Their Jobs to Technology (15.09.2026)",
@@ -67,12 +59,16 @@
       "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
     },
     {
+      "titel": "Barchart/Nasdaq: Stocks Settle Mostly Lower as Nvidia Weakness Pressures Chipmakers (18.11.2026)",
+      "url": "https://www.nasdaq.com/articles/stocks-settle-mostly-lower-nvidia-weakness-pressures-chipmakers"
+    },
+    {
       "titel": "StockTitan: Stock Market Today (19.11.2026)",
       "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026"
     },
     {
-      "titel": "StockTitan: Anthropic IPO – ANT First Trading Day (19.11.2026)",
-      "url": "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026"
+      "titel": "RFE/RL: 4 Takeaways From The Trilateral Summit (19.11.2026)",
+      "url": "https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html"
     }
   ]
 }
