@@ -1,74 +1,74 @@
 {
-  "datum": "2026-11-24",
-  "index": 86,
+  "datum": "2026-11-26",
+  "index": 87,
   "uhrzeit": "23:52",
-  "trend": "stabil",
+  "trend": "steigend",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "Die KI-Angst dreht: 48 Prozent fürchten, für zu wenig KI-Nutzung beurteilt zu werden.",
-    "befund": "In einer weltweiten Befragung von 3.001 Fachkräften sorgen sich 48 Prozent, man könnte sie für zu wenig KI-Nutzung bewerten – nur 20 Prozent fürchten Kritik, weil sie KI nutzen. Wer geschult ist, nutzt KI weit häufiger: 93 gegenüber 50 Prozent. Zugleich fürchten 27 Prozent der US-Beschäftigten, Technologie mache ihren Job überflüssig.",
-    "fuehrungsimplikation": "Aus „KI nimmt meinen Job“ wird „Ich bin nicht schnell genug“. Das ist ein Führungsthema, kein Technikthema. Druck zur KI-Nutzung ohne Befähigung erzeugt Schein-Nutzung und stille Angst. Führung sagt klar, wo KI Wert schafft und wofür gewonnene Zeit genutzt wird, schafft Zeit zum Lernen und macht Fehler beim Ausprobieren besprechbar. Frage für diese Woche: Woran merkt Ihr Team, dass gutes Urteil mehr zählt als die Zahl der KI-Anfragen?",
+    "titel": "60 Prozent der Beschäftigten wissen nicht, was ihre Führung beim Thema KI von ihnen erwartet.",
+    "befund": "In einer US-Befragung von 1.020 Beschäftigten sagen 60 Prozent, KI werde in ihrem Job nicht erwartet oder es gebe keine klar definierten Erwartungen. 43 Prozent sehen ihre KI-Fähigkeiten hinter dem Bedarf, 44 Prozent fühlen sich vom Lerndruck überfordert, 35 Prozent sorgen sich deshalb um ihren Arbeitsplatz.",
+    "fuehrungsimplikation": "Die Angst entsteht nicht an der Technik, sondern an der Unklarheit. Wo niemand sagt, was erwartet wird, füllt jede und jeder die Lücke mit dem Vergleich zu Kollegen – und mit Lernen in der Freizeit. Das ist eine Führungsaufgabe: für das eigene Team konkret beschreiben, wofür KI genutzt werden soll, welche Standards gelten und wie viel Lernzeit in der Arbeitszeit vorgesehen ist. Frage für diese Woche: Könnte jedes Mitglied Ihres Teams in zwei Sätzen sagen, was Sie beim Thema KI von ihm erwarten?",
     "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
-    "quelle": "LSE Inclusion Initiative/Protiviti, 17.11.2026 · Gallup, 15.09.2026"
+    "quelle": "Resume Now/PR Newswire, 23./24.11.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 97,
-      "delta": 0,
+      "wert": 98,
+      "delta": 1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "RFE/RL, 19.11.2026",
-      "befund": "Erhöht, unverändert. Großmächte reden miteinander, ohne verbindlich zu vereinbaren: Das Dreiertreffen in Shenzhen endete mit einer vagen Erklärung zu nuklearen Risiken, Europa und die Ukraine saßen nicht am Tisch. Führung plant mit offenen Gesprächskanälen, aber ohne Deal als Planungsgrundlage – Szenarien statt Prognosen."
+      "quelle": "Euronews/AP, 25.11.2026",
+      "befund": "Leicht gestiegen. Die USA schlagen neue Zölle gegen 14 Handelspartner vor, darunter 15 Prozent auf EU-Waren zusätzlich zu bestehenden Zöllen; eine Anhörung könnte das Inkrafttreten bis Januar verzögern. Für Führung heißt das: Preis-, Margen- und Lieferkettenszenarien jetzt rechnen – diesmal mit Datum."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "LSE/Protiviti, 17.11.2026 · Gallup, 15.09.2026",
-      "befund": "Leicht gestiegen. Die Angst verschiebt sich: 48 Prozent der Beschäftigten weltweit fürchten, für zu wenig KI-Nutzung beurteilt zu werden. In den USA sorgen sich 27 Prozent, Technologie mache ihren Job überflüssig – ein Höchstwert. Wo Beschäftigte Respekt und Fürsorge erleben, ist diese Sorge messbar geringer."
+      "quelle": "Resume Now/PR Newswire, 23./24.11.2026",
+      "befund": "Sehr hoch, unverändert. Die KI-Angst wird zur Kompetenzangst: 43 Prozent sehen ihre Fähigkeiten hinter dem Bedarf, 39 Prozent fürchten, dass schnellere Kollegen ihnen den Rang ablaufen. Klare Erwartungen und Lernzeit im Arbeitsalltag senken den Druck stärker als jedes weitere Tool."
     },
     {
       "name": "Nichtlinear",
-      "wert": 97,
-      "delta": 0,
+      "wert": 98,
+      "delta": 1,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "Barchart/Nasdaq, 18.11.2026 · StockTitan, 19.11.2026",
-      "befund": "Sehr hoch, unverändert. Rekordzahlen schützen nicht mehr: Nvidia meldet 115,8 Milliarden US-Dollar Quartalsumsatz und schließt dennoch im Minus; KI- und Chipwerte ziehen die Märkte nach unten. Der Markt fragt nicht mehr, ob KI wirkt, sondern ob sie sich rechnet. Führung bindet KI-Budgets an nachweisbaren Nutzen."
+      "quelle": "Yahoo Finance, 25.11.2026 · finanzen.at, 25.11.2026",
+      "befund": "Leicht gestiegen. Die Stimmung am KI-Kapitalmarkt kippt binnen Tagen: Die Anthropic-Aktie fällt unter ihren Ausgabepreis von 83 US-Dollar, der Marktwert liegt bei rund 1,09 Billionen. Der DAX rutscht mit minus 1,26 Prozent unter 25.000 Punkte. Führung koppelt KI-Budgets an nachweisbaren Ertrag."
     },
     {
       "name": "Unbegreiflich",
-      "wert": 52,
-      "delta": 0,
+      "wert": 53,
+      "delta": 1,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Barchart/Nasdaq · RFE/RL, 18./19.11.2026",
-      "befund": "Unverändert. Rekord ohne Vertrauen, Gespräch ohne Ergebnis: Die gewohnten Deutungsmuster greifen schlechter. Orientierung heißt, Signale von Substanz zu trennen, eigene Annahmen offenzulegen und regelmäßig zu prüfen."
+      "quelle": "Gartner, 16.11.2026",
+      "befund": "Leicht gestiegen. 95 Prozent der Organisationen hatten binnen zwölf Monaten mindestens einen Vorfall mit KI-Agenten, nur 15 Prozent haben automatische Sicherungen gegen außer Kontrolle geratene Agenten. Wer Agenten einsetzt, legt vorher fest: Wer haftet, wer stoppt, wie wird eskaliert."
     }
   ],
   "quellen": [
     {
-      "titel": "Protiviti/LSE: AI at Work – 48% of Employees Worry They Will Be Judged for Not Using AI Enough (17.11.2026)",
-      "url": "https://www.protiviti.com/us-en/press-release-ai-at-work-lse-protiviti-research"
+      "titel": "Resume Now/PR Newswire: The AI Skills Race (23.11.2026)",
+      "url": "https://www.prnewswire.com/news-releases/the-ai-skills-race-43-of-workers-say-their-ai-skills-are-behind-what-they-need-to-stay-competitive-302948373.html"
     },
     {
-      "titel": "Gallup: More U.S. Workers Fear Losing Their Jobs to Technology (15.09.2026)",
-      "url": "https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx"
+      "titel": "Resume Now/PR Newswire: The AI-Whelmed Worker (24.11.2026)",
+      "url": "https://www.prnewswire.com/news-releases/the-ai-whelmed-worker-44-feel-overwhelmed-by-the-pressure-to-learn-and-use-ai-at-work-302948516.html"
     },
     {
-      "titel": "Gallup: Using AI More Does Not Reassure Workers (09.09.2026)",
-      "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+      "titel": "Euronews: US proposes new tariffs on 14 major trading partners (25.11.2026)",
+      "url": "https://www.euronews.com/2026/11/25/us-proposes-new-tariffs-on-14-major-trading-partners-the-eu-included"
     },
     {
-      "titel": "Barchart/Nasdaq: Stocks Settle Mostly Lower as Nvidia Weakness Pressures Chipmakers (18.11.2026)",
-      "url": "https://www.nasdaq.com/articles/stocks-settle-mostly-lower-nvidia-weakness-pressures-chipmakers"
+      "titel": "Yahoo Finance: Anthropic stock sinks further below IPO price (25.11.2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-sinks-further-below-ipo-price-as-investors-sour-on-the-amodei-ai-bet-100918869.html"
     },
     {
-      "titel": "StockTitan: Stock Market Today (19.11.2026)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-19-2026"
+      "titel": "finanzen.at: XETRA-SCHLUSS – DAX rutscht wieder unter 25.000 Punkte (25.11.2026)",
+      "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-schwach-dax-rutscht-wieder-unter-25-000-punkte-1036800435"
     },
     {
-      "titel": "RFE/RL: 4 Takeaways From The Trilateral Summit (19.11.2026)",
-      "url": "https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html"
+      "titel": "Gartner: Weak AI Governance Will Lead to Business-Critical Service Disruptions (16.11.2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028"
     }
   ]
 }
