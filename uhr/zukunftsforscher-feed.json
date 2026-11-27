@@ -1,74 +1,74 @@
 {
-  "datum": "2026-11-26",
+  "datum": "2026-11-27",
   "index": 87,
   "uhrzeit": "23:52",
-  "trend": "steigend",
+  "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "60 Prozent der Beschäftigten wissen nicht, was ihre Führung beim Thema KI von ihnen erwartet.",
-    "befund": "In einer US-Befragung von 1.020 Beschäftigten sagen 60 Prozent, KI werde in ihrem Job nicht erwartet oder es gebe keine klar definierten Erwartungen. 43 Prozent sehen ihre KI-Fähigkeiten hinter dem Bedarf, 44 Prozent fühlen sich vom Lerndruck überfordert, 35 Prozent sorgen sich deshalb um ihren Arbeitsplatz.",
-    "fuehrungsimplikation": "Die Angst entsteht nicht an der Technik, sondern an der Unklarheit. Wo niemand sagt, was erwartet wird, füllt jede und jeder die Lücke mit dem Vergleich zu Kollegen – und mit Lernen in der Freizeit. Das ist eine Führungsaufgabe: für das eigene Team konkret beschreiben, wofür KI genutzt werden soll, welche Standards gelten und wie viel Lernzeit in der Arbeitszeit vorgesehen ist. Frage für diese Woche: Könnte jedes Mitglied Ihres Teams in zwei Sätzen sagen, was Sie beim Thema KI von ihm erwarten?",
-    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
-    "quelle": "Resume Now/PR Newswire, 23./24.11.2026"
+    "titel": "KI-Agenten bremsen zuerst die Einstiegsjobs – Führung muss Lernwege bewusst neu bauen.",
+    "befund": "Eine Auswertung von 34,8 Mio. US-Stellenanzeigen zeigt: Je stärker ein Unternehmen KI-Agenten ausgesetzt ist, desto langsamer wachsen seine Ausschreibungen – um 2,1 Prozent in sechs Monaten je Standardabweichung, nach Claude Code 2.0 um 4,7 Prozent. Betroffen sind nicht-seniore Rollen, nicht die Spitze.",
+    "fuehrungsimplikation": "Wenn Agenten die Einstiegsaufgaben übernehmen, verschwindet der Ort, an dem Nachwuchs bisher gelernt hat. Kurzfristig spart das Stellen, in drei Jahren fehlt der Mittelbau. Gute Teams entstehen nicht zufällig: Wer Agenten einführt, plant zugleich, wie Berufseinsteiger Urteilskraft erwerben – über Mentoring, Mitarbeit an echten Entscheidungen und die Kontrolle von Agentenarbeit als Lerninhalt. Frage für diese Woche: Welche Aufgabe in Ihrem Bereich war bisher die Lernschule für Neue – und wer übernimmt sie jetzt?",
+    "kapitel": "Kapitel 21 (Warum gute Teams keine Zufälle sind) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
+    "quelle": "Borri/Cheremukhin/Liu/Tsyvinski, arXiv, 20.11.2026 · Burning Glass Institute/NPR, 23.11.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
       "wert": 98,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Euronews/AP, 25.11.2026",
-      "befund": "Leicht gestiegen. Die USA schlagen neue Zölle gegen 14 Handelspartner vor, darunter 15 Prozent auf EU-Waren zusätzlich zu bestehenden Zöllen; eine Anhörung könnte das Inkrafttreten bis Januar verzögern. Für Führung heißt das: Preis-, Margen- und Lieferkettenszenarien jetzt rechnen – diesmal mit Datum."
+      "quelle": "Destatis, 25./26.11.2026",
+      "befund": "Unverändert hoch. Die deutsche Wirtschaft wuchs im dritten Quartal nur um 0,1 Prozent, die erste Schätzung lag bei 0,2 Prozent. Die Reallöhne stiegen um 1,3 Prozent. Die Zolldrohung aus den USA bleibt bestehen. Für Führung heißt das: Planung auf Stagnation auslegen und Projekte nach Cash-Wirkung priorisieren."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Resume Now/PR Newswire, 23./24.11.2026",
-      "befund": "Sehr hoch, unverändert. Die KI-Angst wird zur Kompetenzangst: 43 Prozent sehen ihre Fähigkeiten hinter dem Bedarf, 39 Prozent fürchten, dass schnellere Kollegen ihnen den Rang ablaufen. Klare Erwartungen und Lernzeit im Arbeitsalltag senken den Druck stärker als jedes weitere Tool."
+      "quelle": "LSE/Protiviti, 24.11.2026",
+      "befund": "Sehr hoch, unverändert. Die KI-Angst wird zur Statusangst: 48 Prozent der Beschäftigten fürchten, negativ aufzufallen, weil sie zu wenig KI nutzen; nur 20 Prozent sorgen sich, für ihre KI-Nutzung beurteilt zu werden. Führung misst Ergebnisse, nicht Nutzungsquoten, und macht offene KI-Nutzung ausdrücklich erwünscht."
     },
     {
       "name": "Nichtlinear",
       "wert": 98,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "Yahoo Finance, 25.11.2026 · finanzen.at, 25.11.2026",
-      "befund": "Leicht gestiegen. Die Stimmung am KI-Kapitalmarkt kippt binnen Tagen: Die Anthropic-Aktie fällt unter ihren Ausgabepreis von 83 US-Dollar, der Marktwert liegt bei rund 1,09 Billionen. Der DAX rutscht mit minus 1,26 Prozent unter 25.000 Punkte. Führung koppelt KI-Budgets an nachweisbaren Ertrag."
+      "quelle": "arXiv, 20.11.2026",
+      "befund": "Unverändert hoch. Eine einzelne Softwareveröffentlichung verschiebt messbar die Einstellungspläne ganzer Unternehmen. Solche Sprünge kommen ohne Vorlauf. Für Führung heißt das: Personal- und Ausbildungsplanung in kürzeren Zyklen überprüfen, statt auf Jahresplanung zu vertrauen."
     },
     {
       "name": "Unbegreiflich",
-      "wert": 53,
+      "wert": 54,
       "delta": 1,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Gartner, 16.11.2026",
-      "befund": "Leicht gestiegen. 95 Prozent der Organisationen hatten binnen zwölf Monaten mindestens einen Vorfall mit KI-Agenten, nur 15 Prozent haben automatische Sicherungen gegen außer Kontrolle geratene Agenten. Wer Agenten einsetzt, legt vorher fest: Wer haftet, wer stoppt, wie wird eskaliert."
+      "quelle": "TÜV-Verband/forsa, 24.11.2026",
+      "befund": "Leicht gestiegen. 90 Prozent der Menschen in Deutschland sehen in KI Risiken, die sich derzeit nicht abschätzen lassen (Vorjahr 79 Prozent), 81 Prozent sorgen sich um den Kontrollverlust – obwohl 81 Prozent generative KI nutzen. Mehr Nutzung schafft nicht mehr Verständnis. Führung erklärt, wofür KI eingesetzt wird und wo ihre Grenzen liegen."
     }
   ],
   "quellen": [
     {
-      "titel": "Resume Now/PR Newswire: The AI Skills Race (23.11.2026)",
-      "url": "https://www.prnewswire.com/news-releases/the-ai-skills-race-43-of-workers-say-their-ai-skills-are-behind-what-they-need-to-stay-competitive-302948373.html"
+      "titel": "Borri et al.: The Rise of Agents and the Labor Market (arXiv, 20.11.2026)",
+      "url": "https://arxiv.org/abs/2611.27210"
     },
     {
-      "titel": "Resume Now/PR Newswire: The AI-Whelmed Worker (24.11.2026)",
-      "url": "https://www.prnewswire.com/news-releases/the-ai-whelmed-worker-44-feel-overwhelmed-by-the-pressure-to-learn-and-use-ai-at-work-302948516.html"
+      "titel": "NPR/WLRN: AI is making it hard for young people to find work (23.11.2026)",
+      "url": "https://www.wlrn.org/npr-breaking-news/2026-11-23/ai-is-making-it-hard-for-young-people-to-find-work-report-says"
     },
     {
-      "titel": "Euronews: US proposes new tariffs on 14 major trading partners (25.11.2026)",
-      "url": "https://www.euronews.com/2026/11/25/us-proposes-new-tariffs-on-14-major-trading-partners-the-eu-included"
+      "titel": "Destatis: BIP im 3. Quartal 2026 (25.11.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html"
     },
     {
-      "titel": "Yahoo Finance: Anthropic stock sinks further below IPO price (25.11.2026)",
-      "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-sinks-further-below-ipo-price-as-investors-sour-on-the-amodei-ai-bet-100918869.html"
+      "titel": "Destatis: Reallöhne im 3. Quartal 2026 (26.11.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
     },
     {
-      "titel": "finanzen.at: XETRA-SCHLUSS – DAX rutscht wieder unter 25.000 Punkte (25.11.2026)",
-      "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-schwach-dax-rutscht-wieder-unter-25-000-punkte-1036800435"
+      "titel": "Fair Play Talks: LSE/Protiviti – fear of being judged for not using AI enough (24.11.2026)",
+      "url": "https://www.fairplaytalks.com/2026/11/24/nearly-half-of-workers-fear-being-judged-for-not-using-ai-enough-study-shows/"
     },
     {
-      "titel": "Gartner: Weak AI Governance Will Lead to Business-Critical Service Disruptions (16.11.2026)",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028"
+      "titel": "TÜV-Verband: TÜV-KI-Studie 2026 (24.11.2026)",
+      "url": "http://www.verbaende.com/news/pressemitteilung/tuev-ki-studie-2026-vier-von-fuenf-nutzen-ki-sicherheitsbedenken-wachsen-175727/"
     }
   ]
 }
