@@ -1,15 +1,15 @@
 {
-  "datum": "2026-11-27",
+  "datum": "2026-11-28",
   "index": 87,
   "uhrzeit": "23:52",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "KI-Agenten bremsen zuerst die Einstiegsjobs – Führung muss Lernwege bewusst neu bauen.",
-    "befund": "Eine Auswertung von 34,8 Mio. US-Stellenanzeigen zeigt: Je stärker ein Unternehmen KI-Agenten ausgesetzt ist, desto langsamer wachsen seine Ausschreibungen – um 2,1 Prozent in sechs Monaten je Standardabweichung, nach Claude Code 2.0 um 4,7 Prozent. Betroffen sind nicht-seniore Rollen, nicht die Spitze.",
-    "fuehrungsimplikation": "Wenn Agenten die Einstiegsaufgaben übernehmen, verschwindet der Ort, an dem Nachwuchs bisher gelernt hat. Kurzfristig spart das Stellen, in drei Jahren fehlt der Mittelbau. Gute Teams entstehen nicht zufällig: Wer Agenten einführt, plant zugleich, wie Berufseinsteiger Urteilskraft erwerben – über Mentoring, Mitarbeit an echten Entscheidungen und die Kontrolle von Agentenarbeit als Lerninhalt. Frage für diese Woche: Welche Aufgabe in Ihrem Bereich war bisher die Lernschule für Neue – und wer übernimmt sie jetzt?",
-    "kapitel": "Kapitel 21 (Warum gute Teams keine Zufälle sind) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
-    "quelle": "Borri/Cheremukhin/Liu/Tsyvinski, arXiv, 20.11.2026 · Burning Glass Institute/NPR, 23.11.2026"
+    "titel": "KI verändert die Arbeit, doch nur 16 Prozent der Unternehmen haben eine Strategie für die Folgen bei den Menschen.",
+    "befund": "In einer Deloitte-Befragung von 806 Aufsichtsräten und Vorständen in 53 Ländern sagen nur 16 Prozent, ihre Organisation habe eine etablierte Strategie für die Folgen der Technologie-Transformation auf die Belegschaft. Nur 12 Prozent überwachen vollständig, wie Investitionen zwischen Technik und Befähigung der Menschen verteilt werden.",
+    "fuehrungsimplikation": "Die Technik bekommt einen Plan, die Menschen bekommen eine Hoffnung. Das reicht nicht, wenn zugleich Stellen wegfallen und die Angst vor Bedeutungsverlust wächst. Wer KI einführt, gehört mit der Personalfrage an denselben Tisch: Welche Rollen ändern sich, wer lernt was, und wie viel vom Budget fließt in Befähigung statt nur in Systeme? Frage für diese Woche: Wenn in Ihrem Gremium über KI entschieden wird – wer spricht dort für die Menschen, deren Arbeit sich ändert?",
+    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
+    "quelle": "Deloitte Global Boardroom Program, 10.11.2026"
   },
   "bani": [
     {
@@ -17,58 +17,50 @@
       "wert": 98,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Destatis, 25./26.11.2026",
-      "befund": "Unverändert hoch. Die deutsche Wirtschaft wuchs im dritten Quartal nur um 0,1 Prozent, die erste Schätzung lag bei 0,2 Prozent. Die Reallöhne stiegen um 1,3 Prozent. Die Zolldrohung aus den USA bleibt bestehen. Für Führung heißt das: Planung auf Stagnation auslegen und Projekte nach Cash-Wirkung priorisieren."
+      "quelle": "Bundesagentur für Arbeit, 27.11.2026",
+      "befund": "Unverändert hoch. In Deutschland arbeiten 227.000 Menschen weniger als vor einem Jahr, die sozialversicherungspflichtige Beschäftigung liegt 61.000 unter Vorjahr. Saisonbereinigt stieg die Arbeitslosigkeit im November um 9.000 auf eine Quote von 6,2 Prozent. Für Führung heißt das: Personalplanung auf Halten und Umschulen ausrichten, nicht auf Wachstum."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "LSE/Protiviti, 24.11.2026",
-      "befund": "Sehr hoch, unverändert. Die KI-Angst wird zur Statusangst: 48 Prozent der Beschäftigten fürchten, negativ aufzufallen, weil sie zu wenig KI nutzen; nur 20 Prozent sorgen sich, für ihre KI-Nutzung beurteilt zu werden. Führung misst Ergebnisse, nicht Nutzungsquoten, und macht offene KI-Nutzung ausdrücklich erwünscht."
+      "quelle": "Gallup, 15.09.2026",
+      "befund": "Sehr hoch, unverändert. 27 Prozent der US-Beschäftigten fürchten, dass Technologie ihren Job überflüssig macht – ein Höchstwert; bei den 18- bis 44-Jährigen sind es 34 Prozent. Schwache Arbeitsmärkte verstärken diese Sorge auch in Europa. Führung spricht die Angst offen an, statt sie als Widerstand zu deuten."
     },
     {
       "name": "Nichtlinear",
       "wert": 98,
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "arXiv, 20.11.2026",
-      "befund": "Unverändert hoch. Eine einzelne Softwareveröffentlichung verschiebt messbar die Einstellungspläne ganzer Unternehmen. Solche Sprünge kommen ohne Vorlauf. Für Führung heißt das: Personal- und Ausbildungsplanung in kürzeren Zyklen überprüfen, statt auf Jahresplanung zu vertrauen."
+      "quelle": "IAB, 25.11.2026",
+      "befund": "Unverändert hoch. Konjunktur und Beschäftigung laufen auseinander: Das IAB-Arbeitsmarktbarometer fiel im November um 0,4 auf 99,7 Punkte, die Beschäftigungskomponente auf 99,4. Eine leichte Erholung bringt keine neuen Stellen. Für Führung heißt das: Wachstumssignale nicht automatisch in Einstellungspläne übersetzen."
     },
     {
       "name": "Unbegreiflich",
       "wert": 54,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "TÜV-Verband/forsa, 24.11.2026",
-      "befund": "Leicht gestiegen. 90 Prozent der Menschen in Deutschland sehen in KI Risiken, die sich derzeit nicht abschätzen lassen (Vorjahr 79 Prozent), 81 Prozent sorgen sich um den Kontrollverlust – obwohl 81 Prozent generative KI nutzen. Mehr Nutzung schafft nicht mehr Verständnis. Führung erklärt, wofür KI eingesetzt wird und wo ihre Grenzen liegen."
+      "quelle": "Deloitte, 10.11.2026",
+      "befund": "Unverändert. 49 Prozent der befragten Aufsichtsräte und Vorstände sagen, ihre Boards beziehen Personalfragen nicht durchgängig in KI-Diskussionen ein. 62 Prozent sehen fehlendes Wissen im Gremium als wichtigsten Hebel. Wer die Wirkung auf Menschen nicht versteht, kann sie nicht steuern. Führung macht diese Wirkung sichtbar und besprechbar."
     }
   ],
   "quellen": [
     {
-      "titel": "Borri et al.: The Rise of Agents and the Labor Market (arXiv, 20.11.2026)",
-      "url": "https://arxiv.org/abs/2611.27210"
+      "titel": "Deloitte: AI reshapes the workforce – boards face governance challenge (10.11.2026)",
+      "url": "https://www.deloitte.com/global/en/about/press-room/ai-workforce-board-governance-challenge.html"
     },
     {
-      "titel": "NPR/WLRN: AI is making it hard for young people to find work (23.11.2026)",
-      "url": "https://www.wlrn.org/npr-breaking-news/2026-11-23/ai-is-making-it-hard-for-young-people-to-find-work-report-says"
+      "titel": "Bundesagentur für Arbeit: Arbeitsmarkt im November 2026 (27.11.2026)",
+      "url": "https://www.presseportal.de/pm/6776/6399040"
     },
     {
-      "titel": "Destatis: BIP im 3. Quartal 2026 (25.11.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html"
+      "titel": "Netz Trends: IAB-Arbeitsmarktbarometer November 2026 (25.11.2026)",
+      "url": "https://www.netz-trends.de/arbeitsmarkt-iab-barometer-november-2026/"
     },
     {
-      "titel": "Destatis: Reallöhne im 3. Quartal 2026 (26.11.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
-    },
-    {
-      "titel": "Fair Play Talks: LSE/Protiviti – fear of being judged for not using AI enough (24.11.2026)",
-      "url": "https://www.fairplaytalks.com/2026/11/24/nearly-half-of-workers-fear-being-judged-for-not-using-ai-enough-study-shows/"
-    },
-    {
-      "titel": "TÜV-Verband: TÜV-KI-Studie 2026 (24.11.2026)",
-      "url": "http://www.verbaende.com/news/pressemitteilung/tuev-ki-studie-2026-vier-von-fuenf-nutzen-ki-sicherheitsbedenken-wachsen-175727/"
+      "titel": "Gallup: More U.S. Workers Fear Losing Their Jobs to Technology (15.09.2026)",
+      "url": "https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx"
     }
   ]
 }
