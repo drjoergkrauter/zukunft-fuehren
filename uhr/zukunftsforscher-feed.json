@@ -1,15 +1,15 @@
 {
-  "datum": "2026-11-28",
+  "datum": "2026-11-29",
   "index": 87,
   "uhrzeit": "23:52",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "KI verändert die Arbeit, doch nur 16 Prozent der Unternehmen haben eine Strategie für die Folgen bei den Menschen.",
-    "befund": "In einer Deloitte-Befragung von 806 Aufsichtsräten und Vorständen in 53 Ländern sagen nur 16 Prozent, ihre Organisation habe eine etablierte Strategie für die Folgen der Technologie-Transformation auf die Belegschaft. Nur 12 Prozent überwachen vollständig, wie Investitionen zwischen Technik und Befähigung der Menschen verteilt werden.",
-    "fuehrungsimplikation": "Die Technik bekommt einen Plan, die Menschen bekommen eine Hoffnung. Das reicht nicht, wenn zugleich Stellen wegfallen und die Angst vor Bedeutungsverlust wächst. Wer KI einführt, gehört mit der Personalfrage an denselben Tisch: Welche Rollen ändern sich, wer lernt was, und wie viel vom Budget fließt in Befähigung statt nur in Systeme? Frage für diese Woche: Wenn in Ihrem Gremium über KI entschieden wird – wer spricht dort für die Menschen, deren Arbeit sich ändert?",
-    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
-    "quelle": "Deloitte Global Boardroom Program, 10.11.2026"
+    "titel": "Die Generation Z rückt ins Management nach – doch nur ein Viertel hat einen Mentor, obwohl 58 Prozent einen wollen.",
+    "befund": "Laut Indeed Hiring Lab stellt die Generation Z in den USA 24 Prozent der Erwerbspersonen, aber erst 12 Prozent der Manager. 2027 dürfte sie die Babyboomer im Management überholen. 58 Prozent wünschen sich einen Mentor, nur 25 Prozent haben einen. 67 Prozent sind offen für einen Jobwechsel.",
+    "fuehrungsimplikation": "Der Generationenwechsel in der Führung kommt schneller als die Vorbereitung darauf. Wer Nachwuchs ohne Begleitung in Verantwortung schiebt, riskiert Überforderung – und verliert ihn an den nächsten Arbeitgeber. Mentoring ist deshalb kein Extra, sondern Teil der Führungsaufgabe: Erfahrene geben Urteil und Netzwerk weiter, Jüngere bringen neue Arbeitsweisen ein. Frage für diese Woche: Wer in Ihrem Team könnte in zwei Jahren führen – und wer begleitet diese Person heute?",
+    "kapitel": "Kapitel 20 (Führung, die man teilt) und Kapitel 21 (Warum gute Teams keine Zufälle sind)",
+    "quelle": "Indeed Hiring Lab, 18.11.2026"
   },
   "bani": [
     {
@@ -46,6 +46,10 @@
     }
   ],
   "quellen": [
+    {
+      "titel": "Indeed Hiring Lab: Gen Z at Work (18.11.2026)",
+      "url": "https://hiringlab.indeed.com/2026/11/18/gen-z-at-work/"
+    },
     {
       "titel": "Deloitte: AI reshapes the workforce – boards face governance challenge (10.11.2026)",
       "url": "https://www.deloitte.com/global/en/about/press-room/ai-workforce-board-governance-challenge.html"
