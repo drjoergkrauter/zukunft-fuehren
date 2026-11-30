@@ -1,15 +1,15 @@
 {
-  "datum": "2026-11-29",
-  "index": 87,
-  "uhrzeit": "23:52",
-  "trend": "stabil",
+  "datum": "2026-11-30",
+  "index": 88,
+  "uhrzeit": "23:53",
+  "trend": "steigend",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "Die Generation Z rückt ins Management nach – doch nur ein Viertel hat einen Mentor, obwohl 58 Prozent einen wollen.",
-    "befund": "Laut Indeed Hiring Lab stellt die Generation Z in den USA 24 Prozent der Erwerbspersonen, aber erst 12 Prozent der Manager. 2027 dürfte sie die Babyboomer im Management überholen. 58 Prozent wünschen sich einen Mentor, nur 25 Prozent haben einen. 67 Prozent sind offen für einen Jobwechsel.",
-    "fuehrungsimplikation": "Der Generationenwechsel in der Führung kommt schneller als die Vorbereitung darauf. Wer Nachwuchs ohne Begleitung in Verantwortung schiebt, riskiert Überforderung – und verliert ihn an den nächsten Arbeitgeber. Mentoring ist deshalb kein Extra, sondern Teil der Führungsaufgabe: Erfahrene geben Urteil und Netzwerk weiter, Jüngere bringen neue Arbeitsweisen ein. Frage für diese Woche: Wer in Ihrem Team könnte in zwei Jahren führen – und wer begleitet diese Person heute?",
-    "kapitel": "Kapitel 20 (Führung, die man teilt) und Kapitel 21 (Warum gute Teams keine Zufälle sind)",
-    "quelle": "Indeed Hiring Lab, 18.11.2026"
+    "titel": "95 Prozent der Organisationen hatten schon einen Vorfall mit KI-Agenten – nur 15 Prozent können sie automatisch stoppen.",
+    "befund": "Gartner hat 298 IT-Infrastruktur-Leiter in den USA und Großbritannien befragt: 95 Prozent der Organisationen erlebten in den letzten zwölf Monaten mindestens einen Vorfall mit KI-Agenten. Nur 15 Prozent haben automatische Schutzschalter gegen außer Kontrolle geratene Agenten. 57 Prozent halten ihre Governance für schwach.",
+    "fuehrungsimplikation": "KI-Agenten handeln im Namen der Organisation – also braucht jeder Agent eine verantwortliche Person, klare Rechte und eine Notbremse. Das ist keine IT-Frage, sondern Führungsaufgabe: Wer Agenten einführt, delegiert Entscheidungen und bleibt für sie verantwortlich. Gartner rät, Agenten wie eigene Identitäten zu führen und festzulegen, welche weiterlaufen müssen und welche sofort gestoppt werden. Frage für diese Woche: Welche Agenten arbeiten in Ihrem Bereich – und wer kann sie anhalten?",
+    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 5 (KI ist Kollege, nicht Werkzeug)",
+    "quelle": "Gartner, 16.11.2026"
   },
   "bani": [
     {
@@ -17,16 +17,16 @@
       "wert": 98,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Bundesagentur für Arbeit, 27.11.2026",
-      "befund": "Unverändert hoch. In Deutschland arbeiten 227.000 Menschen weniger als vor einem Jahr, die sozialversicherungspflichtige Beschäftigung liegt 61.000 unter Vorjahr. Saisonbereinigt stieg die Arbeitslosigkeit im November um 9.000 auf eine Quote von 6,2 Prozent. Für Führung heißt das: Personalplanung auf Halten und Umschulen ausrichten, nicht auf Wachstum."
+      "quelle": "Destatis, 18.11.2026",
+      "befund": "Unverändert hoch. Im dritten Quartal arbeiteten in Deutschland 45,67 Millionen Menschen, 222.000 weniger als vor einem Jahr. Das Produzierende Gewerbe ohne Bau verlor 164.000 Stellen, öffentliche Dienste, Erziehung und Gesundheit gewannen 172.000. Für Führung heißt das: Der Umbau läuft quer durch Branchen – Umschulen und Halten haben Vorrang vor Wachstum."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Gallup, 15.09.2026",
-      "befund": "Sehr hoch, unverändert. 27 Prozent der US-Beschäftigten fürchten, dass Technologie ihren Job überflüssig macht – ein Höchstwert; bei den 18- bis 44-Jährigen sind es 34 Prozent. Schwache Arbeitsmärkte verstärken diese Sorge auch in Europa. Führung spricht die Angst offen an, statt sie als Widerstand zu deuten."
+      "quelle": "Hartley u. a., 22.10.2026",
+      "befund": "Sehr hoch, unverändert. US-Beschäftigte schätzen ihr Risiko, binnen zwei Jahren durch generative KI den Job zu verlieren, auf 21 Prozent. Die Sorge wächst mit der Nutzung: zehn Stunden mehr KI pro Woche heben sie um 3,3 Punkte. Messbare Folgen für Stellen zeigen sich bisher kaum. Führung begleitet gerade die intensiven Nutzer, nicht nur die Zögerer."
     },
     {
       "name": "Nichtlinear",
@@ -38,33 +38,29 @@
     },
     {
       "name": "Unbegreiflich",
-      "wert": 54,
-      "delta": 0,
+      "wert": 56,
+      "delta": 2,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Deloitte, 10.11.2026",
-      "befund": "Unverändert. 49 Prozent der befragten Aufsichtsräte und Vorstände sagen, ihre Boards beziehen Personalfragen nicht durchgängig in KI-Diskussionen ein. 62 Prozent sehen fehlendes Wissen im Gremium als wichtigsten Hebel. Wer die Wirkung auf Menschen nicht versteht, kann sie nicht steuern. Führung macht diese Wirkung sichtbar und besprechbar."
+      "quelle": "Gartner, 16.11.2026",
+      "befund": "Leicht gestiegen. 70 Prozent der befragten Infrastruktur-Leiter glauben, ihre KI-Agenten bewegten sich in sicheren Grenzen – obwohl 95 Prozent der Organisationen bereits Vorfälle hatten und 55 Prozent ihre Risikowerkzeuge für völlig veraltet halten. Was Agenten tun, wird schwerer überschaubar. Führung schafft Sichtbarkeit: Protokolle, Zuständigkeiten, Eskalationswege."
     }
   ],
   "quellen": [
     {
-      "titel": "Indeed Hiring Lab: Gen Z at Work (18.11.2026)",
-      "url": "https://hiringlab.indeed.com/2026/11/18/gen-z-at-work/"
+      "titel": "Gartner: Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028 (16.11.2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028"
     },
     {
-      "titel": "Deloitte: AI reshapes the workforce – boards face governance challenge (10.11.2026)",
-      "url": "https://www.deloitte.com/global/en/about/press-room/ai-workforce-board-governance-challenge.html"
+      "titel": "Destatis: Erwerbstätigkeit im 3. Quartal 2026 (18.11.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_404_13321.html"
     },
     {
-      "titel": "Bundesagentur für Arbeit: Arbeitsmarkt im November 2026 (27.11.2026)",
-      "url": "https://www.presseportal.de/pm/6776/6399040"
+      "titel": "Hartley, Jolevski, Melo, Moore: Job Loss Fears in the First Years of Generative AI (22.10.2026)",
+      "url": "https://static1.squarespace.com/static/5db66111f991e52a4912a9cb/t/6ae51896d2853e4442edc1b8/1793398934073/HJMM_JobLossFears_Oct2026.pdf"
     },
     {
       "titel": "Netz Trends: IAB-Arbeitsmarktbarometer November 2026 (25.11.2026)",
       "url": "https://www.netz-trends.de/arbeitsmarkt-iab-barometer-november-2026/"
-    },
-    {
-      "titel": "Gallup: More U.S. Workers Fear Losing Their Jobs to Technology (15.09.2026)",
-      "url": "https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx"
     }
   ]
 }
