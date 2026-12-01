@@ -1,15 +1,15 @@
 {
-  "datum": "2026-11-30",
+  "datum": "2026-12-01",
   "index": 88,
   "uhrzeit": "23:53",
-  "trend": "steigend",
+  "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "95 Prozent der Organisationen hatten schon einen Vorfall mit KI-Agenten – nur 15 Prozent können sie automatisch stoppen.",
-    "befund": "Gartner hat 298 IT-Infrastruktur-Leiter in den USA und Großbritannien befragt: 95 Prozent der Organisationen erlebten in den letzten zwölf Monaten mindestens einen Vorfall mit KI-Agenten. Nur 15 Prozent haben automatische Schutzschalter gegen außer Kontrolle geratene Agenten. 57 Prozent halten ihre Governance für schwach.",
-    "fuehrungsimplikation": "KI-Agenten handeln im Namen der Organisation – also braucht jeder Agent eine verantwortliche Person, klare Rechte und eine Notbremse. Das ist keine IT-Frage, sondern Führungsaufgabe: Wer Agenten einführt, delegiert Entscheidungen und bleibt für sie verantwortlich. Gartner rät, Agenten wie eigene Identitäten zu führen und festzulegen, welche weiterlaufen müssen und welche sofort gestoppt werden. Frage für diese Woche: Welche Agenten arbeiten in Ihrem Bereich – und wer kann sie anhalten?",
-    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 5 (KI ist Kollege, nicht Werkzeug)",
-    "quelle": "Gartner, 16.11.2026"
+    "titel": "KI verdichtet Arbeit: 36 Prozent der häufigen Nutzer spüren höhere Leistungserwartungen – Entlastung bleibt aus.",
+    "befund": "Gallup hat 21.648 US-Beschäftigte befragt: 53 Prozent nutzen KI, 32 Prozent häufig, 16 Prozent täglich (2023: 21, 11, 4). Häufige Nutzer sparen Zeit bei Suche und Schreiben. Doch 36 Prozent von ihnen sagen, KI habe die täglichen Erwartungen erhöht, und 33 Prozent spüren Druck, KI zu nutzen.",
+    "fuehrungsimplikation": "Die Produktivitätsdividende der KI wird stillschweigend als Mehrarbeit eingepreist. Wer gesparte Zeit automatisch in höhere Ziele übersetzt, riskiert Erschöpfung gerade bei den engagiertesten Nutzern – und verliert Qualität. Führung entscheidet bewusst, wohin gewonnene Zeit fließt: in Entlastung, Lernen oder neue Aufgaben. Und sie sagt es offen. Frage für diese Woche: Haben Sie in Ihrem Team vereinbart, was mit der Zeit geschieht, die KI freimacht?",
+    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 16 (Woher Sie Ihre Kraft nehmen)",
+    "quelle": "Gallup, 16.11.2026"
   },
   "bani": [
     {
@@ -17,50 +17,50 @@
       "wert": 98,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Destatis, 18.11.2026",
-      "befund": "Unverändert hoch. Im dritten Quartal arbeiteten in Deutschland 45,67 Millionen Menschen, 222.000 weniger als vor einem Jahr. Das Produzierende Gewerbe ohne Bau verlor 164.000 Stellen, öffentliche Dienste, Erziehung und Gesundheit gewannen 172.000. Für Führung heißt das: Der Umbau läuft quer durch Branchen – Umschulen und Halten haben Vorrang vor Wachstum."
+      "quelle": "Bundesagentur für Arbeit, 27.11.2026",
+      "befund": "Unverändert hoch. Im November waren 2,936 Millionen Menschen arbeitslos, Quote 6,2 Prozent – 51.000 mehr als vor einem Jahr, saisonbereinigt 9.000 mehr als im Vormonat. Die Industrie baut ab, soziale und öffentliche Dienste bauen auf. Für Führung heißt das: Stellen sichern und Menschen gezielt umschulen, statt auf eine Belebung zu warten."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Hartley u. a., 22.10.2026",
-      "befund": "Sehr hoch, unverändert. US-Beschäftigte schätzen ihr Risiko, binnen zwei Jahren durch generative KI den Job zu verlieren, auf 21 Prozent. Die Sorge wächst mit der Nutzung: zehn Stunden mehr KI pro Woche heben sie um 3,3 Punkte. Messbare Folgen für Stellen zeigen sich bisher kaum. Führung begleitet gerade die intensiven Nutzer, nicht nur die Zögerer."
+      "quelle": "Gallup, 16.11.2026",
+      "befund": "Sehr hoch, unverändert. Die Sorge verschiebt sich: von der Angst, ersetzt zu werden, zur Angst, nicht mitzuhalten. 33 Prozent der häufigen KI-Nutzer spüren Druck, KI einzusetzen, bei seltenen Nutzern sind es 17 Prozent. Führung nimmt diesen Druck ernst und setzt Erwartungen bewusst, statt sie stillschweigend steigen zu lassen."
     },
     {
       "name": "Nichtlinear",
       "wert": 98,
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "IAB, 25.11.2026",
-      "befund": "Unverändert hoch. Konjunktur und Beschäftigung laufen auseinander: Das IAB-Arbeitsmarktbarometer fiel im November um 0,4 auf 99,7 Punkte, die Beschäftigungskomponente auf 99,4. Eine leichte Erholung bringt keine neuen Stellen. Für Führung heißt das: Wachstumssignale nicht automatisch in Einstellungspläne übersetzen."
+      "quelle": "Destatis, 30.11.2026",
+      "befund": "Unverändert hoch. Die Inflation sinkt im November auf 2,6 Prozent, getragen von der Energie (+9,6 nach +12,7 Prozent). Der Kern ohne Energie und Nahrungsmittel steigt dagegen auf 2,2 Prozent. Für Führung heißt das: Die sinkende Gesamtrate ist kein Entwarnungssignal für Lohn- und Preisplanung 2027."
     },
     {
       "name": "Unbegreiflich",
       "wert": 56,
-      "delta": 2,
+      "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
       "quelle": "Gartner, 16.11.2026",
-      "befund": "Leicht gestiegen. 70 Prozent der befragten Infrastruktur-Leiter glauben, ihre KI-Agenten bewegten sich in sicheren Grenzen – obwohl 95 Prozent der Organisationen bereits Vorfälle hatten und 55 Prozent ihre Risikowerkzeuge für völlig veraltet halten. Was Agenten tun, wird schwerer überschaubar. Führung schafft Sichtbarkeit: Protokolle, Zuständigkeiten, Eskalationswege."
+      "befund": "Unverändert. Was KI-Agenten in Organisationen tun, bleibt schwer überschaubar: 70 Prozent der befragten Infrastruktur-Leiter halten ihre Agenten für sicher begrenzt, obwohl 95 Prozent der Organisationen schon Vorfälle hatten. Führung schafft Sichtbarkeit: Zuständigkeiten, Protokolle, Eskalationswege."
     }
   ],
   "quellen": [
     {
+      "titel": "Gallup: How AI Is Changing the Way Employees Spend Time at Work (16.11.2026)",
+      "url": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx"
+    },
+    {
+      "titel": "Bundesagentur für Arbeit: Arbeitsmarkt im November 2026 (27.11.2026)",
+      "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+    },
+    {
+      "titel": "Destatis: Inflationsrate im November 2026 voraussichtlich +2,6 % (30.11.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+    },
+    {
       "titel": "Gartner: Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028 (16.11.2026)",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028"
-    },
-    {
-      "titel": "Destatis: Erwerbstätigkeit im 3. Quartal 2026 (18.11.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_404_13321.html"
-    },
-    {
-      "titel": "Hartley, Jolevski, Melo, Moore: Job Loss Fears in the First Years of Generative AI (22.10.2026)",
-      "url": "https://static1.squarespace.com/static/5db66111f991e52a4912a9cb/t/6ae51896d2853e4442edc1b8/1793398934073/HJMM_JobLossFears_Oct2026.pdf"
-    },
-    {
-      "titel": "Netz Trends: IAB-Arbeitsmarktbarometer November 2026 (25.11.2026)",
-      "url": "https://www.netz-trends.de/arbeitsmarkt-iab-barometer-november-2026/"
     }
   ]
 }
