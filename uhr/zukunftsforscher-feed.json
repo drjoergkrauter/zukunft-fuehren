@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-01",
+  "datum": "2026-12-02",
   "index": 88,
   "uhrzeit": "23:53",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "KI verdichtet Arbeit: 36 Prozent der häufigen Nutzer spüren höhere Leistungserwartungen – Entlastung bleibt aus.",
-    "befund": "Gallup hat 21.648 US-Beschäftigte befragt: 53 Prozent nutzen KI, 32 Prozent häufig, 16 Prozent täglich (2023: 21, 11, 4). Häufige Nutzer sparen Zeit bei Suche und Schreiben. Doch 36 Prozent von ihnen sagen, KI habe die täglichen Erwartungen erhöht, und 33 Prozent spüren Druck, KI zu nutzen.",
-    "fuehrungsimplikation": "Die Produktivitätsdividende der KI wird stillschweigend als Mehrarbeit eingepreist. Wer gesparte Zeit automatisch in höhere Ziele übersetzt, riskiert Erschöpfung gerade bei den engagiertesten Nutzern – und verliert Qualität. Führung entscheidet bewusst, wohin gewonnene Zeit fließt: in Entlastung, Lernen oder neue Aufgaben. Und sie sagt es offen. Frage für diese Woche: Haben Sie in Ihrem Team vereinbart, was mit der Zeit geschieht, die KI freimacht?",
-    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 16 (Woher Sie Ihre Kraft nehmen)",
-    "quelle": "Gallup, 16.11.2026"
+    "titel": "Pflege trifft Arbeit: 17 Prozent der Erwerbstätigen zwischen 55 und 64 betreuen Angehörige.",
+    "befund": "Destatis zufolge betreuen 10 Prozent der Erwerbstätigen von 25 bis 64 Jahren pflegebedürftige Angehörige, bei den 55- bis 64-Jährigen 17 Prozent. Ein Drittel wendet dafür zehn Stunden oder mehr pro Woche auf. 28 Prozent der Pflegenden haben ihre Arbeit angepasst, meist durch weniger Stunden (13 Prozent).",
+    "fuehrungsimplikation": "Pflege ist kein Randthema, sondern betrifft gerade die erfahrensten Mitarbeitenden – oft unsichtbar, weil niemand darüber spricht. Wer sie verliert oder in die Teilzeit drängt, verliert Wissen, das in einem schrumpfenden Arbeitsmarkt kaum zu ersetzen ist. Führung macht das Thema besprechbar und bietet flexible Zeiten, Ortswahl und Vertretung an, bevor jemand kündigt. Frage für diese Woche: Wüssten Sie, wer in Ihrem Team gerade Angehörige pflegt?",
+    "kapitel": "Kapitel 7 (Hybrid 2.0) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
+    "quelle": "Destatis, 12.11.2026"
   },
   "bani": [
     {
@@ -17,8 +17,8 @@
       "wert": 98,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Bundesagentur für Arbeit, 27.11.2026",
-      "befund": "Unverändert hoch. Im November waren 2,936 Millionen Menschen arbeitslos, Quote 6,2 Prozent – 51.000 mehr als vor einem Jahr, saisonbereinigt 9.000 mehr als im Vormonat. Die Industrie baut ab, soziale und öffentliche Dienste bauen auf. Für Führung heißt das: Stellen sichern und Menschen gezielt umschulen, statt auf eine Belebung zu warten."
+      "quelle": "Bundesagentur für Arbeit, 27.11. und 30.10.2026",
+      "befund": "Unverändert hoch. Im November waren 2,936 Millionen Menschen arbeitslos, Quote 6,2 Prozent, saisonbereinigt 9.000 mehr als im Vormonat. Zugleich begannen nur 40 Prozent der gemeldeten Ausbildungsbewerber eine Ausbildung – der geringste Wert seit der Wiedervereinigung. Für Führung heißt das: Einstieg und Ausbildung sichern, denn hier entsteht die Führungsgeneration von morgen."
     },
     {
       "name": "Ängstlich",
@@ -47,12 +47,20 @@
   ],
   "quellen": [
     {
-      "titel": "Gallup: How AI Is Changing the Way Employees Spend Time at Work (16.11.2026)",
-      "url": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx"
+      "titel": "Destatis: Pflege – 10 % der Erwerbstätigen von 25 bis 64 Jahren betreuen Angehörige (12.11.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N079_23.html"
     },
     {
       "titel": "Bundesagentur für Arbeit: Arbeitsmarkt im November 2026 (27.11.2026)",
       "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+    },
+    {
+      "titel": "Bundesagentur für Arbeit: Ausbildungsmarktbilanz 2025/26 (30.10.2026)",
+      "url": "https://www.arbeitsagentur.de/presse/2026-42-ausbildungsmarktbilanz-2025-2026"
+    },
+    {
+      "titel": "Gallup: How AI Is Changing the Way Employees Spend Time at Work (16.11.2026)",
+      "url": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx"
     },
     {
       "titel": "Destatis: Inflationsrate im November 2026 voraussichtlich +2,6 % (30.11.2026)",
