@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-02",
+  "datum": "2026-12-04",
   "index": 88,
   "uhrzeit": "23:53",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "Pflege trifft Arbeit: 17 Prozent der Erwerbstätigen zwischen 55 und 64 betreuen Angehörige.",
-    "befund": "Destatis zufolge betreuen 10 Prozent der Erwerbstätigen von 25 bis 64 Jahren pflegebedürftige Angehörige, bei den 55- bis 64-Jährigen 17 Prozent. Ein Drittel wendet dafür zehn Stunden oder mehr pro Woche auf. 28 Prozent der Pflegenden haben ihre Arbeit angepasst, meist durch weniger Stunden (13 Prozent).",
-    "fuehrungsimplikation": "Pflege ist kein Randthema, sondern betrifft gerade die erfahrensten Mitarbeitenden – oft unsichtbar, weil niemand darüber spricht. Wer sie verliert oder in die Teilzeit drängt, verliert Wissen, das in einem schrumpfenden Arbeitsmarkt kaum zu ersetzen ist. Führung macht das Thema besprechbar und bietet flexible Zeiten, Ortswahl und Vertretung an, bevor jemand kündigt. Frage für diese Woche: Wüssten Sie, wer in Ihrem Team gerade Angehörige pflegt?",
-    "kapitel": "Kapitel 7 (Hybrid 2.0) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
-    "quelle": "Destatis, 12.11.2026"
+    "titel": "KI verschließt Eingänge: Wo sie Stellen kostet, trifft es vor allem Berufseinsteiger.",
+    "befund": "Eine neue OECD-Befragung von über 8.000 Arbeitgebern in 13 Ländern, darunter Deutschland, zeigt: Nur 11 Prozent der KI-Anwender haben Personal abgebaut, 39 Prozent aufgebaut. Wo KI zum Abbau beitrug, sehen 47 Prozent Berufseinsteiger und 45 Prozent Geringqualifizierte stärker betroffen. Meist geschieht das über Einstellungsstopps (38 Prozent), seltener über Entlassungen (28 Prozent).",
+    "fuehrungsimplikation": "KI verändert zuerst, wer eingestellt wird – nicht, wie viele arbeiten. Das Risiko liegt in der Nachwuchspipeline, nicht im Bestand, und es bleibt in der Arbeitslosenquote unsichtbar. Jeder Einstellungsstopp „wegen KI“ ist eine Entscheidung über die Führungskräfte von 2030. Führung baut Einstiegsrollen zu Lernrollen um: KI übernimmt Routine, Menschen lernen früh Urteil und Verantwortung. Frage für diese Woche: Wie viele Einstiegsstellen hat Ihr Bereich in diesem Jahr nicht mehr besetzt – und wer hat das entschieden?",
+    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 6 (Wer sitzt am Tisch)",
+    "quelle": "OECD, Dezember 2026"
   },
   "bani": [
     {
@@ -25,8 +25,8 @@
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Gallup, 16.11.2026",
-      "befund": "Sehr hoch, unverändert. Die Sorge verschiebt sich: von der Angst, ersetzt zu werden, zur Angst, nicht mitzuhalten. 33 Prozent der häufigen KI-Nutzer spüren Druck, KI einzusetzen, bei seltenen Nutzern sind es 17 Prozent. Führung nimmt diesen Druck ernst und setzt Erwartungen bewusst, statt sie stillschweigend steigen zu lassen."
+      "quelle": "OECD, Dezember 2026",
+      "befund": "Sehr hoch, unverändert. 16 Prozent der Beschäftigten sind sehr oder extrem besorgt, ihren Job binnen eines Jahres durch KI zu verlieren, aber nur 8 Prozent kennen KI-bedingte Jobverluste im eigenen Betrieb. Ohne Sekundarabschluss sind es 25 Prozent, mit Hochschulabschluss 14 Prozent. Führung adressiert die Angst dort, wo sie am größten ist: in Produktion, Lager und Service, nicht nur im Büro."
     },
     {
       "name": "Nichtlinear",
@@ -47,8 +47,8 @@
   ],
   "quellen": [
     {
-      "titel": "Destatis: Pflege – 10 % der Erwerbstätigen von 25 bis 64 Jahren betreuen Angehörige (12.11.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N079_23.html"
+      "titel": "OECD: The employment impact of AI (Dezember 2026)",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html"
     },
     {
       "titel": "Bundesagentur für Arbeit: Arbeitsmarkt im November 2026 (27.11.2026)",
@@ -57,10 +57,6 @@
     {
       "titel": "Bundesagentur für Arbeit: Ausbildungsmarktbilanz 2025/26 (30.10.2026)",
       "url": "https://www.arbeitsagentur.de/presse/2026-42-ausbildungsmarktbilanz-2025-2026"
-    },
-    {
-      "titel": "Gallup: How AI Is Changing the Way Employees Spend Time at Work (16.11.2026)",
-      "url": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx"
     },
     {
       "titel": "Destatis: Inflationsrate im November 2026 voraussichtlich +2,6 % (30.11.2026)",
