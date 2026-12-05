@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-04",
+  "datum": "2026-12-05",
   "index": 88,
   "uhrzeit": "23:53",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "KI verschließt Eingänge: Wo sie Stellen kostet, trifft es vor allem Berufseinsteiger.",
-    "befund": "Eine neue OECD-Befragung von über 8.000 Arbeitgebern in 13 Ländern, darunter Deutschland, zeigt: Nur 11 Prozent der KI-Anwender haben Personal abgebaut, 39 Prozent aufgebaut. Wo KI zum Abbau beitrug, sehen 47 Prozent Berufseinsteiger und 45 Prozent Geringqualifizierte stärker betroffen. Meist geschieht das über Einstellungsstopps (38 Prozent), seltener über Entlassungen (28 Prozent).",
-    "fuehrungsimplikation": "KI verändert zuerst, wer eingestellt wird – nicht, wie viele arbeiten. Das Risiko liegt in der Nachwuchspipeline, nicht im Bestand, und es bleibt in der Arbeitslosenquote unsichtbar. Jeder Einstellungsstopp „wegen KI“ ist eine Entscheidung über die Führungskräfte von 2030. Führung baut Einstiegsrollen zu Lernrollen um: KI übernimmt Routine, Menschen lernen früh Urteil und Verantwortung. Frage für diese Woche: Wie viele Einstiegsstellen hat Ihr Bereich in diesem Jahr nicht mehr besetzt – und wer hat das entschieden?",
-    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 6 (Wer sitzt am Tisch)",
-    "quelle": "OECD, Dezember 2026"
+    "titel": "KI ist im Alltag angekommen, aber kaum im Kern der Arbeit – der Nutzen entsteht erst durch Umbau.",
+    "befund": "Laut OECD nutzen in den meisten OECD- und G20-Ländern 60 bis 75 Prozent der Erwachsenen generative KI, aber weniger als 10 Prozent täglich bei der Arbeit. Nur 20 Prozent setzen sie für den wichtigsten Teil ihrer Arbeit ein. Der Abstand zwischen großen und kleinen Firmen wuchs 2023 bis 2025 von 23 auf 35 Prozentpunkte – obwohl die Kosten je Aufgabe in 18 Monaten um 53 Prozent fielen.",
+    "fuehrungsimplikation": "Das Werkzeug ist billig und verbreitet; der Engpass ist die Arbeitsorganisation. Lizenzen erzeugen Nutzung, aber keinen Wert. Wert entsteht dort, wo Führung Kerntätigkeiten neu zuschneidet: Was macht künftig die KI, was der Mensch, wer verantwortet das Ergebnis? Für den Mittelstand heißt das: Die Lücke zu den Großen wächst, wenn KI Sache einzelner Enthusiasten bleibt. Frage für diese Woche: Bei welcher Kerntätigkeit Ihres Bereichs arbeitet KI heute schon mit – und wer hat diesen Ablauf bewusst neu gestaltet?",
+    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
+    "quelle": "OECD Economic Outlook, 04.12.2026"
   },
   "bani": [
     {
@@ -17,50 +17,50 @@
       "wert": 98,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Bundesagentur für Arbeit, 27.11. und 30.10.2026",
-      "befund": "Unverändert hoch. Im November waren 2,936 Millionen Menschen arbeitslos, Quote 6,2 Prozent, saisonbereinigt 9.000 mehr als im Vormonat. Zugleich begannen nur 40 Prozent der gemeldeten Ausbildungsbewerber eine Ausbildung – der geringste Wert seit der Wiedervereinigung. Für Führung heißt das: Einstieg und Ausbildung sichern, denn hier entsteht die Führungsgeneration von morgen."
+      "quelle": "OECD, 04.12.2026; Bundesagentur für Arbeit, 27.11.2026",
+      "befund": "Unverändert hoch. Die OECD hebt die Weltprognose für 2026 auf 3,2 Prozent, der Euroraum bleibt bei 1,0 bis 1,3 Prozent bis 2028 – Wachstum mit dünner werdenden Puffern. In Deutschland waren im November 2,936 Millionen Menschen arbeitslos. Für Führung heißt das: Planung für 2027 auf schwaches Wachstum auslegen, nicht auf Rückenwind hoffen."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "OECD, Dezember 2026",
-      "befund": "Sehr hoch, unverändert. 16 Prozent der Beschäftigten sind sehr oder extrem besorgt, ihren Job binnen eines Jahres durch KI zu verlieren, aber nur 8 Prozent kennen KI-bedingte Jobverluste im eigenen Betrieb. Ohne Sekundarabschluss sind es 25 Prozent, mit Hochschulabschluss 14 Prozent. Führung adressiert die Angst dort, wo sie am größten ist: in Produktion, Lager und Service, nicht nur im Büro."
+      "quelle": "World Economic Forum, 03.12.2026",
+      "befund": "Sehr hoch, unverändert. Bis 2032 erwartet das WEF 217 Millionen neue und 128 Millionen verdrängte Jobs, netto 89 Millionen. KI allein schafft rund 19 Millionen und verdrängt rund 18 Millionen – kaum Saldo, viel Umverteilung. Angst entsteht, wo das „Wohin“ fehlt. Führung macht interne Wechselpfade sichtbar, bevor Rollen wegfallen."
     },
     {
       "name": "Nichtlinear",
       "wert": 98,
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "Destatis, 30.11.2026",
-      "befund": "Unverändert hoch. Die Inflation sinkt im November auf 2,6 Prozent, getragen von der Energie (+9,6 nach +12,7 Prozent). Der Kern ohne Energie und Nahrungsmittel steigt dagegen auf 2,2 Prozent. Für Führung heißt das: Die sinkende Gesamtrate ist kein Entwarnungssignal für Lohn- und Preisplanung 2027."
+      "quelle": "OECD, 04.12.2026",
+      "befund": "Unverändert hoch. Die OECD sieht die Risiken nach unten gerichtet: höhere Energiepreise, eine Neubewertung von KI-Firmen an den Märkten und wachsende KI-bezogene Verschuldung. Zusammen könnten sie das Weltwachstum 2027 um rund 0,7 Prozentpunkte drücken. Für Führung heißt das: KI-Investitionen und Anbieterabhängigkeiten auf Ertrag und Ausfallrisiko prüfen."
     },
     {
       "name": "Unbegreiflich",
       "wert": 56,
       "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Gartner, 16.11.2026",
-      "befund": "Unverändert. Was KI-Agenten in Organisationen tun, bleibt schwer überschaubar: 70 Prozent der befragten Infrastruktur-Leiter halten ihre Agenten für sicher begrenzt, obwohl 95 Prozent der Organisationen schon Vorfälle hatten. Führung schafft Sichtbarkeit: Zuständigkeiten, Protokolle, Eskalationswege."
+      "quelle": "OECD, 04.12.2026; Gartner, 16.11.2026",
+      "befund": "Unverändert. Wo KI Produktivität bringt, ist schwer zu messen: Die OECD sieht bisher begrenzte Effekte und erwartet eine J-Kurve, weil Investitionen in Prozesse und Kompetenzen nicht erfasst werden. Zugleich bleiben KI-Agenten in Organisationen schwer überschaubar. Führung schafft Sichtbarkeit: Wirkung messen, Zuständigkeiten klären."
     }
   ],
   "quellen": [
     {
-      "titel": "OECD: The employment impact of AI (Dezember 2026)",
-      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html"
+      "titel": "OECD Economic Outlook 2026/2: Adopting artificial intelligence – from technological promise to economic gains (04.12.2026)",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+    },
+    {
+      "titel": "OECD: Economic Outlook – Growth holds, but buffers are wearing thin (04.12.2026)",
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+    },
+    {
+      "titel": "World Economic Forum: Future of Jobs Report 2027 (03.12.2026)",
+      "url": "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032"
     },
     {
       "titel": "Bundesagentur für Arbeit: Arbeitsmarkt im November 2026 (27.11.2026)",
       "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
-    },
-    {
-      "titel": "Bundesagentur für Arbeit: Ausbildungsmarktbilanz 2025/26 (30.10.2026)",
-      "url": "https://www.arbeitsagentur.de/presse/2026-42-ausbildungsmarktbilanz-2025-2026"
-    },
-    {
-      "titel": "Destatis: Inflationsrate im November 2026 voraussichtlich +2,6 % (30.11.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
     },
     {
       "titel": "Gartner: Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028 (16.11.2026)",
