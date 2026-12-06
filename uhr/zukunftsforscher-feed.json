@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-05",
+  "datum": "2026-12-06",
   "index": 88,
   "uhrzeit": "23:53",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "KI ist im Alltag angekommen, aber kaum im Kern der Arbeit – der Nutzen entsteht erst durch Umbau.",
-    "befund": "Laut OECD nutzen in den meisten OECD- und G20-Ländern 60 bis 75 Prozent der Erwachsenen generative KI, aber weniger als 10 Prozent täglich bei der Arbeit. Nur 20 Prozent setzen sie für den wichtigsten Teil ihrer Arbeit ein. Der Abstand zwischen großen und kleinen Firmen wuchs 2023 bis 2025 von 23 auf 35 Prozentpunkte – obwohl die Kosten je Aufgabe in 18 Monaten um 53 Prozent fielen.",
-    "fuehrungsimplikation": "Das Werkzeug ist billig und verbreitet; der Engpass ist die Arbeitsorganisation. Lizenzen erzeugen Nutzung, aber keinen Wert. Wert entsteht dort, wo Führung Kerntätigkeiten neu zuschneidet: Was macht künftig die KI, was der Mensch, wer verantwortet das Ergebnis? Für den Mittelstand heißt das: Die Lücke zu den Großen wächst, wenn KI Sache einzelner Enthusiasten bleibt. Frage für diese Woche: Bei welcher Kerntätigkeit Ihres Bereichs arbeitet KI heute schon mit – und wer hat diesen Ablauf bewusst neu gestaltet?",
-    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
-    "quelle": "OECD Economic Outlook, 04.12.2026"
+    "titel": "Der Berufseinstieg bricht weg – nicht wegen KI, aber die Angst vor KI wächst schneller als ihre Wirkung.",
+    "befund": "29 Prozent der Personalverantwortlichen in Deutschland stellen derzeit keine Berufseinsteigenden ein. Als Grund nennen 38 Prozent fehlenden Bedarf, je 26 Prozent Kosten und die Vorliebe für Erfahrene, nur 4 Prozent KI. Zugleich fürchten 46 Prozent der Berufseinsteigenden, durch KI überflüssig zu werden.",
+    "fuehrungsimplikation": "Zwei Lücken öffnen sich gleichzeitig. Wer heute beim Nachwuchs spart, hat in zwei, drei Jahren weniger erfahrene Fachkräfte und weniger Führungskandidaten – in kleinen Jahrgängen wiegt das doppelt. Und wo niemand erklärt, was KI ersetzt und was nicht, füllt Angst die Lücke: Rückzug, Wechselbereitschaft, Misstrauen. Führung sagt offen, welche Einstiegsaufgaben sich ändern und welche Lernwege bleiben. Frage für diese Woche: Weiß Ihr jüngstes Teammitglied, wie seine Arbeit in zwei Jahren aussieht – und hat es das von Ihnen gehört?",
+    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
+    "quelle": "ifo Institut / Stepstone, 01.12.2026"
   },
   "bani": [
     {
@@ -25,8 +25,8 @@
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "World Economic Forum, 03.12.2026",
-      "befund": "Sehr hoch, unverändert. Bis 2032 erwartet das WEF 217 Millionen neue und 128 Millionen verdrängte Jobs, netto 89 Millionen. KI allein schafft rund 19 Millionen und verdrängt rund 18 Millionen – kaum Saldo, viel Umverteilung. Angst entsteht, wo das „Wohin“ fehlt. Führung macht interne Wechselpfade sichtbar, bevor Rollen wegfallen."
+      "quelle": "ifo Institut / Stepstone, 01.12.2026; World Economic Forum, 03.12.2026",
+      "befund": "Sehr hoch, unverändert. 46 Prozent der Berufseinsteigenden in Deutschland fürchten, durch KI überflüssig zu werden – am stärksten in Marketing, Kommunikation und Verwaltung. Das WEF erwartet bis 2032 viel Umverteilung, kaum Saldo durch KI. Angst entsteht, wo das „Wohin“ fehlt. Führung macht Lern- und Wechselpfade sichtbar, bevor Rollen wegfallen."
     },
     {
       "name": "Nichtlinear",
@@ -46,6 +46,10 @@
     }
   ],
   "quellen": [
+    {
+      "titel": "ifo Institut: Jeder dritte Personalverantwortliche stellt aktuell keine Berufseinsteigenden mehr ein (01.12.2026)",
+      "url": "https://www.ifo.de/pressemitteilung/2026-12-01/personalverantwortliche-keine-berufseinsteigenden"
+    },
     {
       "titel": "OECD Economic Outlook 2026/2: Adopting artificial intelligence – from technological promise to economic gains (04.12.2026)",
       "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
