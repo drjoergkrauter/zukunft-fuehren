@@ -1,32 +1,32 @@
 {
-  "datum": "2026-12-07",
-  "index": 88,
+  "datum": "2026-12-08",
+  "index": 89,
   "uhrzeit": "23:53",
-  "trend": "stabil",
+  "trend": "steigend",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "KI findet Schwächen in der Verschlüsselung – die Umstellung wird zur Führungsaufgabe, nicht zum IT-Detail.",
-    "befund": "Die NSA ruft zur sofortigen Umstellung auf quantensichere Verschlüsselung auf; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle unterstützen das. Anthropic und OpenAI ziehen ihre eigene Umstellung auf das erste Halbjahr 2027 vor, weil ihre Modelle Schwächen in verbreiteter Kryptografie fanden. Eine akute Gefahr für die Öffentlichkeit sehen sie nicht.",
-    "fuehrungsimplikation": "Das ist kein Grund zur Panik, aber ein Grund zum Handeln. Wer nicht weiß, wo in der eigenen Organisation ältere Verschlüsselung steckt, kann weder Risiko noch Aufwand einschätzen. Die Umstellung braucht eine verantwortliche Person, ein Inventar und einen Zeitplan – und eine Sprache, die Mitarbeitende und Kunden nicht verunsichert, wenn Schlagzeilen wie „KI knackt das Internet“ kursieren. Frage für diese Woche: Wer in Ihrem Haus verantwortet die Verschlüsselung – und wann haben Sie zuletzt mit dieser Person gesprochen?",
-    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 1 (Die Polykrise ist kein Sonderfall mehr)",
-    "quelle": "Fortune, 05.12.2026"
+    "titel": "KI streicht kaum Stellen – aber sie verengt den Einstieg. Die Karriereleiter wird zur Führungsfrage.",
+    "befund": "Laut OECD-Befragung von über 8.000 Arbeitgebern in 13 Ländern, darunter Deutschland, bauen KI-Anwender häufiger Personal auf (39 %) als ab (11 %); nur rund 1 % nennt KI als Hauptgrund für Abbau. Wo KI eine Rolle spielt, trifft es vor allem Berufseinsteiger (47 %) und läuft eher über Einstellungsstopps (38 %) als über Kündigungen (28 %).",
+    "fuehrungsimplikation": "Die Gefahr ist nicht die Entlassungswelle, sondern die stille Lücke: Wer heute keine Einsteigerinnen und Einsteiger mehr einstellt, hat in wenigen Jahren keine erfahrenen Fachkräfte und keine Teamleitungen. Einstiegsrollen gehören deshalb bewusst neu zugeschnitten statt per Stopp ausgedünnt – mit früher Verantwortung, Mentoring und Arbeit an der Seite von KI. Frage für diese Woche: Wie viele Einstiegsstellen haben Sie 2026 besetzt – und wer lernt bei Ihnen heute das Handwerk, das Sie 2030 brauchen?",
+    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
+    "quelle": "OECD, 01.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 98,
-      "delta": 0,
+      "wert": 99,
+      "delta": 1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "OECD, 04.12.2026; Fortune, 05.12.2026",
-      "befund": "Unverändert hoch. Die OECD erwartet für den Euroraum nur 1,0 bis 1,1 Prozent Wachstum, die Puffer werden dünner. Dazu kommt eine neue Bruchstelle: Verschlüsselung, auf der Zahlungen, Verträge und Kommunikation ruhen, gilt in Teilen als angreifbar. Für Führung heißt das: Abhängigkeiten von digitaler Grundinfrastruktur kennen und Ausweichwege planen."
+      "quelle": "Destatis, 07.12.2026; OECD, 04.12.2026",
+      "befund": "Leicht gestiegen. Der Auftragseingang der Industrie sank im Oktober um 3,1 Prozent zum Vormonat, ohne Großaufträge um 5,9 Prozent; besonders schwach waren Autoindustrie und Maschinenbau. Die OECD erwartet für den Euroraum nur rund 1 Prozent Wachstum. Für Führung heißt das: Planungen mit Puffer versehen und Abhängigkeiten von einzelnen Kunden und Branchen offenlegen."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Gallup, 09.09.2026; ifo Institut / Stepstone, 01.12.2026",
-      "befund": "Sehr hoch, unverändert. Wer KI häufig nutzt, fürchtet in den USA mehr als doppelt so oft den Jobverlust. Doch Führung wirkt: Wo Beschäftigte sich respektiert fühlen, ist dieser Zusammenhang um 6,8 Punkte schwächer, wo sie Fürsorge erleben, um 11,1 Punkte. In Deutschland fürchten 46 Prozent der Berufseinsteigenden, durch KI überflüssig zu werden. Angst ist auch eine Führungsfrage."
+      "quelle": "OECD, 01.12.2026; Gallup, 09.09.2026",
+      "befund": "Sehr hoch, unverändert. 16 Prozent der Beschäftigten sorgen sich stark, im nächsten Jahr ihren Job an KI zu verlieren, bei Menschen mit geringer Schulbildung 25 Prozent; nur 8 Prozent kennen KI-bedingten Abbau im eigenen Haus. Die Angst übersteigt die Erfahrung. Gallup zeigt: Wo Beschäftigte Respekt und Fürsorge erleben, ist sie deutlich schwächer. Angst ist auch eine Führungsfrage."
     },
     {
       "name": "Nichtlinear",
@@ -34,37 +34,33 @@
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
       "quelle": "OECD, 04.12.2026",
-      "befund": "Unverändert hoch. Die OECD sieht die Risiken nach unten gerichtet: Höhere Energiepreise und eine Neubewertung von KI-Firmen an den Märkten könnten das Weltwachstum 2027 um rund 0,7 Prozentpunkte drücken. Eine einzelne Schwachstelle in verbreiteter Technik kann ganze Branchen zugleich treffen. Für Führung heißt das: in Bandbreiten planen, nicht in Punktprognosen."
+      "befund": "Unverändert hoch. Die OECD sieht die Risiken nach unten gerichtet: Höhere Energiepreise und eine Neubewertung von KI-Firmen an den Märkten könnten das Weltwachstum 2027 um rund 0,7 Prozentpunkte drücken. Dazu kommen steigende Zinsen bei schwacher Industrie. Für Führung heißt das: in Bandbreiten planen, nicht in Punktprognosen."
     },
     {
       "name": "Unbegreiflich",
       "wert": 58,
-      "delta": 2,
+      "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Fortune, 05.12.2026; OECD, 04.12.2026",
-      "befund": "Leicht gestiegen. KI-Modelle finden Schwächen in Verschlüsselung, die Menschen übersehen haben; wie genau, wird bewusst nicht veröffentlicht. Damit wächst der Bereich, den Organisationen nicht selbst prüfen können. Auch der Produktivitätsnutzen von KI bleibt schwer messbar. Führung schafft Sichtbarkeit: klären, was man weiß, was nicht, und wer entscheidet."
+      "quelle": "OECD, 01.12.2026",
+      "befund": "Unverändert. Ob KI den Einstieg in den Beruf dauerhaft verengt, lässt sich noch nicht sicher sagen: Die Effekte sind bisher klein, aber konzentriert, und schwächere Chancen junger Absolventen gab es schon vor dem KI-Schub. Führung schafft Sichtbarkeit: eigene Einstellungs- und Abgangszahlen nach Erfahrungsstufe beobachten, statt auf Schlagzeilen zu reagieren."
     }
   ],
   "quellen": [
     {
-      "titel": "Fortune: Anthropic and OpenAI speed up plans for new security to 2027 (05.12.2026)",
-      "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research"
+      "titel": "OECD: The employment impact of AI – Evidence from the 2026 OECD AI Surveys of Employers and Workers (01.12.2026)",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
     },
     {
-      "titel": "Gallup: Using AI More Does Not Reassure Workers, Managers Do (09.09.2026)",
-      "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+      "titel": "Destatis: Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: −3,1 % zum Vormonat (07.12.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html"
     },
     {
       "titel": "OECD: Economic Outlook – Growth holds, but buffers are wearing thin (04.12.2026)",
       "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
     },
     {
-      "titel": "OECD Economic Outlook 2026/2: Adopting artificial intelligence – from technological promise to economic gains (04.12.2026)",
-      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
-    },
-    {
-      "titel": "ifo Institut: Jeder dritte Personalverantwortliche stellt aktuell keine Berufseinsteigenden mehr ein (01.12.2026)",
-      "url": "https://www.ifo.de/pressemitteilung/2026-12-01/personalverantwortliche-keine-berufseinsteigenden"
+      "titel": "Gallup: Using AI More Does Not Reassure Workers, Managers Do (09.09.2026)",
+      "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
     }
   ]
 }
