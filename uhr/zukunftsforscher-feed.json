@@ -1,24 +1,24 @@
 {
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "index": 89,
   "uhrzeit": "23:53",
-  "trend": "steigend",
+  "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "KI streicht kaum Stellen – aber sie verengt den Einstieg. Die Karriereleiter wird zur Führungsfrage.",
-    "befund": "Laut OECD-Befragung von über 8.000 Arbeitgebern in 13 Ländern, darunter Deutschland, bauen KI-Anwender häufiger Personal auf (39 %) als ab (11 %); nur rund 1 % nennt KI als Hauptgrund für Abbau. Wo KI eine Rolle spielt, trifft es vor allem Berufseinsteiger (47 %) und läuft eher über Einstellungsstopps (38 %) als über Kündigungen (28 %).",
-    "fuehrungsimplikation": "Die Gefahr ist nicht die Entlassungswelle, sondern die stille Lücke: Wer heute keine Einsteigerinnen und Einsteiger mehr einstellt, hat in wenigen Jahren keine erfahrenen Fachkräfte und keine Teamleitungen. Einstiegsrollen gehören deshalb bewusst neu zugeschnitten statt per Stopp ausgedünnt – mit früher Verantwortung, Mentoring und Arbeit an der Seite von KI. Frage für diese Woche: Wie viele Einstiegsstellen haben Sie 2026 besetzt – und wer lernt bei Ihnen heute das Handwerk, das Sie 2030 brauchen?",
-    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
-    "quelle": "OECD, 01.12.2026"
+    "titel": "Arbeitgeber suchen Urteilskraft, nicht Tool-Kompetenz. Denken und Sprechen werden zum Engpass.",
+    "befund": "In einer Gallup-Befragung von 2.500 US-Arbeitgebern sagen 68 Prozent, KI habe die gesuchten Fähigkeiten von Berufseinsteigern verändert. Kommunikation halten 83 Prozent für sehr wichtig, kritisches Denken 68 Prozent, den Umgang mit KI-Werkzeugen nur 30 Prozent. Kritisches Denken ist zugleich am schwersten zu finden (48 Prozent).",
+    "fuehrungsimplikation": "Wenn KI Routineaufgaben übernimmt, verschiebt sich der Wert eines Menschen zu Urteil, Gespräch und Widerspruch. Genau diese Fähigkeiten wachsen aber nicht im Tool-Training, sondern in echter Arbeit mit Feedback – und dieses Übungsfeld schrumpft, wenn KI die Einstiegsaufgaben erledigt. Führung wird damit zur Lernarchitektur: Aufgaben bewusst so schneiden, dass Nachwuchs begründen, abwägen und vertreten muss. Frage für diese Woche: Wann hat jemand aus Ihrem Team zuletzt eine Empfehlung der KI begründet verworfen – und wie haben Sie darauf reagiert?",
+    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 22 (Konflikt ist der bessere Weg)",
+    "quelle": "Gallup/Lumina Foundation, 01.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
       "wert": 99,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Destatis, 07.12.2026; OECD, 04.12.2026",
-      "befund": "Leicht gestiegen. Der Auftragseingang der Industrie sank im Oktober um 3,1 Prozent zum Vormonat, ohne Großaufträge um 5,9 Prozent; besonders schwach waren Autoindustrie und Maschinenbau. Die OECD erwartet für den Euroraum nur rund 1 Prozent Wachstum. Für Führung heißt das: Planungen mit Puffer versehen und Abhängigkeiten von einzelnen Kunden und Branchen offenlegen."
+      "quelle": "Destatis, 07.12.2026; dpa, 07.12.2026",
+      "befund": "Sehr hoch, unverändert. Der Auftragseingang der Industrie sank im Oktober um 3,1 Prozent zum Vormonat. Mercedes-Benz verlängert in den deutschen Werken die Wochenarbeitszeit von 35 auf 37,5 Stunden ohne Lohnausgleich und sichert dafür die Standorte bis längstens Ende 2031. Für Führung heißt das: Sicherheit wird gegen Zugeständnisse getauscht – das muss ehrlich erklärt werden."
     },
     {
       "name": "Ängstlich",
@@ -26,7 +26,7 @@
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
       "quelle": "OECD, 01.12.2026; Gallup, 09.09.2026",
-      "befund": "Sehr hoch, unverändert. 16 Prozent der Beschäftigten sorgen sich stark, im nächsten Jahr ihren Job an KI zu verlieren, bei Menschen mit geringer Schulbildung 25 Prozent; nur 8 Prozent kennen KI-bedingten Abbau im eigenen Haus. Die Angst übersteigt die Erfahrung. Gallup zeigt: Wo Beschäftigte Respekt und Fürsorge erleben, ist sie deutlich schwächer. Angst ist auch eine Führungsfrage."
+      "befund": "Sehr hoch, unverändert. 16 Prozent der Beschäftigten sorgen sich stark, im nächsten Jahr ihren Job an KI zu verlieren, bei Menschen mit geringer Schulbildung 25 Prozent; nur 8 Prozent kennen KI-bedingten Abbau im eigenen Haus. Die Angst übersteigt die Erfahrung. Wo Beschäftigte Respekt und Fürsorge erleben, ist sie deutlich schwächer. Angst ist auch eine Führungsfrage."
     },
     {
       "name": "Nichtlinear",
@@ -41,14 +41,22 @@
       "wert": 58,
       "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "OECD, 01.12.2026",
-      "befund": "Unverändert. Ob KI den Einstieg in den Beruf dauerhaft verengt, lässt sich noch nicht sicher sagen: Die Effekte sind bisher klein, aber konzentriert, und schwächere Chancen junger Absolventen gab es schon vor dem KI-Schub. Führung schafft Sichtbarkeit: eigene Einstellungs- und Abgangszahlen nach Erfahrungsstufe beobachten, statt auf Schlagzeilen zu reagieren."
+      "quelle": "Gallup/Lumina Foundation, 01.12.2026; OECD, 01.12.2026",
+      "befund": "Unverändert. Wie KI den Berufseinstieg verändert, bleibt widersprüchlich: 34 Prozent der befragten US-Arbeitgeber sagen, KI habe ihre Einstiegseinstellungen erhöht, 23 Prozent, sie habe sie gesenkt. Auch die OECD findet bisher kleine, aber konzentrierte Effekte. Führung schafft Sichtbarkeit: eigene Einstellungszahlen nach Erfahrungsstufe beobachten, statt auf Schlagzeilen zu reagieren."
     }
   ],
   "quellen": [
     {
+      "titel": "Gallup/Lumina Foundation: What Employers Value – KI verändert Einstellungen, menschliche Fähigkeiten gefragt (01.12.2026)",
+      "url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx"
+    },
+    {
       "titel": "OECD: The employment impact of AI – Evidence from the 2026 OECD AI Surveys of Employers and Workers (01.12.2026)",
       "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+    },
+    {
+      "titel": "AUTOHAUS/dpa: Mercedes-Werke gesichert – das bedeutet die Einigung für die Beschäftigten (07.12.2026)",
+      "url": "https://www.autohaus.de/nachrichten/autohersteller/mercedes-werke-gesichert-das-bedeutet-die-einigung-fuer-die-beschaeftigten-3947512"
     },
     {
       "titel": "Destatis: Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: −3,1 % zum Vormonat (07.12.2026)",
