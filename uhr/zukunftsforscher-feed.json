@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-09",
+  "datum": "2026-12-11",
   "index": 89,
   "uhrzeit": "23:53",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "Arbeitgeber suchen Urteilskraft, nicht Tool-Kompetenz. Denken und Sprechen werden zum Engpass.",
-    "befund": "In einer Gallup-Befragung von 2.500 US-Arbeitgebern sagen 68 Prozent, KI habe die gesuchten Fähigkeiten von Berufseinsteigern verändert. Kommunikation halten 83 Prozent für sehr wichtig, kritisches Denken 68 Prozent, den Umgang mit KI-Werkzeugen nur 30 Prozent. Kritisches Denken ist zugleich am schwersten zu finden (48 Prozent).",
-    "fuehrungsimplikation": "Wenn KI Routineaufgaben übernimmt, verschiebt sich der Wert eines Menschen zu Urteil, Gespräch und Widerspruch. Genau diese Fähigkeiten wachsen aber nicht im Tool-Training, sondern in echter Arbeit mit Feedback – und dieses Übungsfeld schrumpft, wenn KI die Einstiegsaufgaben erledigt. Führung wird damit zur Lernarchitektur: Aufgaben bewusst so schneiden, dass Nachwuchs begründen, abwägen und vertreten muss. Frage für diese Woche: Wann hat jemand aus Ihrem Team zuletzt eine Empfehlung der KI begründet verworfen – und wie haben Sie darauf reagiert?",
-    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 22 (Konflikt ist der bessere Weg)",
-    "quelle": "Gallup/Lumina Foundation, 01.12.2026"
+    "titel": "Die KI-Angst erreicht die Leistungsträger: Nicht der Job steht in Frage, sondern der eigene Wert.",
+    "befund": "In einer Perceptyx-Befragung von 2.426 Beschäftigten in Nordamerika, Europa und Australien fürchten 66 Prozent derjenigen mit der besten KI-Erfahrung, dass ihre Fähigkeiten weniger gebraucht werden – bei den übrigen KI-Nutzern 36 Prozent. 70 Prozent der Vorreiter sorgen sich, dass gute Arbeit der KI statt ihnen zugeschrieben wird.",
+    "fuehrungsimplikation": "Gerade die Menschen, die KI am wirksamsten nutzen, fragen sich: Bin ich noch gebraucht, und sieht jemand meinen Beitrag? Tool-Schulungen beantworten diese Frage nicht. Führung muss sichtbar machen, was der menschliche Anteil an einem Ergebnis ist, erklären, wie sich Rollen verändern, und mitentscheiden lassen, wofür gewonnene Zeit genutzt wird: Mit echter Mitsprache sind 67 Prozent voll engagiert, ohne sie 28 Prozent. Frage für diese Woche: Wem in Ihrem Team haben Sie zuletzt konkret gesagt, welcher Teil eines KI-gestützten Ergebnisses seine oder ihre Leistung war?",
+    "kapitel": "Kapitel 18 (Sinn ist kein Wandschmuck) und Kapitel 20 (Führung, die man teilt)",
+    "quelle": "Perceptyx, 08.12.2026"
   },
   "bani": [
     {
@@ -17,58 +17,46 @@
       "wert": 99,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Destatis, 07.12.2026; dpa, 07.12.2026",
-      "befund": "Sehr hoch, unverändert. Der Auftragseingang der Industrie sank im Oktober um 3,1 Prozent zum Vormonat. Mercedes-Benz verlängert in den deutschen Werken die Wochenarbeitszeit von 35 auf 37,5 Stunden ohne Lohnausgleich und sichert dafür die Standorte bis längstens Ende 2031. Für Führung heißt das: Sicherheit wird gegen Zugeständnisse getauscht – das muss ehrlich erklärt werden."
+      "quelle": "Destatis, 08.12.2026",
+      "befund": "Sehr hoch, unverändert. Die Produktion im Produzierenden Gewerbe sank im Oktober um 2,8 Prozent zum Vormonat, in der Automobilindustrie um 12,3 Prozent – nach einem Plus von 16,6 Prozent im September. Die Erholung im Herbst trägt nicht. Für Führung heißt das: Kostendisziplin und Szenarien beibehalten, auch wenn einzelne Monate Entwarnung signalisieren."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "OECD, 01.12.2026; Gallup, 09.09.2026",
-      "befund": "Sehr hoch, unverändert. 16 Prozent der Beschäftigten sorgen sich stark, im nächsten Jahr ihren Job an KI zu verlieren, bei Menschen mit geringer Schulbildung 25 Prozent; nur 8 Prozent kennen KI-bedingten Abbau im eigenen Haus. Die Angst übersteigt die Erfahrung. Wo Beschäftigte Respekt und Fürsorge erleben, ist sie deutlich schwächer. Angst ist auch eine Führungsfrage."
+      "quelle": "Perceptyx, 08.12.2026",
+      "befund": "Sehr hoch, unverändert. Die Sorge verschiebt sich vom Jobverlust zur Entwertung: 46 Prozent aller KI-Nutzer fürchten, dass ihre Fähigkeiten weniger gebraucht werden, 48 Prozent, dass ihre Leistung der KI zugeschrieben wird. Für Führung heißt das: Anerkennung und Entwicklungsperspektive werden zum Bindungsthema – auch bei den Stärksten im Team."
     },
     {
       "name": "Nichtlinear",
-      "wert": 98,
-      "delta": 0,
+      "wert": 99,
+      "delta": 1,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "OECD, 04.12.2026",
-      "befund": "Unverändert hoch. Die OECD sieht die Risiken nach unten gerichtet: Höhere Energiepreise und eine Neubewertung von KI-Firmen an den Märkten könnten das Weltwachstum 2027 um rund 0,7 Prozentpunkte drücken. Dazu kommen steigende Zinsen bei schwacher Industrie. Für Führung heißt das: in Bandbreiten planen, nicht in Punktprognosen."
+      "quelle": "Federal Reserve via Fortune, 09.12.2026",
+      "befund": "Leicht gestiegen. Die US-Notenbank hat den Leitzins einstimmig auf 4,00 bis 4,25 Prozent angehoben und signalisiert zwei weitere Schritte 2027. Steigende Kapitalkosten treffen auf eine schwache Industrie in Europa. Für Führung heißt das: KI- und Transformationsprojekte mit höheren Zinsen rechnen und nach Wirkung in überschaubarer Zeit priorisieren."
     },
     {
       "name": "Unbegreiflich",
       "wert": 58,
       "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Gallup/Lumina Foundation, 01.12.2026; OECD, 01.12.2026",
-      "befund": "Unverändert. Wie KI den Berufseinstieg verändert, bleibt widersprüchlich: 34 Prozent der befragten US-Arbeitgeber sagen, KI habe ihre Einstiegseinstellungen erhöht, 23 Prozent, sie habe sie gesenkt. Auch die OECD findet bisher kleine, aber konzentrierte Effekte. Führung schafft Sichtbarkeit: eigene Einstellungszahlen nach Erfahrungsstufe beobachten, statt auf Schlagzeilen zu reagieren."
+      "quelle": "Perceptyx, 08.12.2026",
+      "befund": "Unverändert. Wer am meisten von KI profitiert, ist zugleich am stärksten verunsichert – ein Widerspruch, den einfache Erzählungen von Gewinnern und Verlierern nicht erklären. Führung schafft Orientierung, indem sie im eigenen Team nachfragt, statt Erfolg bei der KI-Nutzung mit Zufriedenheit gleichzusetzen."
     }
   ],
   "quellen": [
     {
-      "titel": "Gallup/Lumina Foundation: What Employers Value – KI verändert Einstellungen, menschliche Fähigkeiten gefragt (01.12.2026)",
-      "url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx"
+      "titel": "Perceptyx: Employees Getting the Most From AI Are Also More Worried About Their Future (08.12.2026)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417142/0/en/employees-getting-the-most-from-ai-are-also-more-worried-about-their-future-new-perceptyx-research-finds.html"
     },
     {
-      "titel": "OECD: The employment impact of AI – Evidence from the 2026 OECD AI Surveys of Employers and Workers (01.12.2026)",
-      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+      "titel": "Destatis: Produktion im Oktober 2026: −2,8 % zum Vormonat (08.12.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html"
     },
     {
-      "titel": "AUTOHAUS/dpa: Mercedes-Werke gesichert – das bedeutet die Einigung für die Beschäftigten (07.12.2026)",
-      "url": "https://www.autohaus.de/nachrichten/autohersteller/mercedes-werke-gesichert-das-bedeutet-die-einigung-fuer-die-beschaeftigten-3947512"
-    },
-    {
-      "titel": "Destatis: Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: −3,1 % zum Vormonat (07.12.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html"
-    },
-    {
-      "titel": "OECD: Economic Outlook – Growth holds, but buffers are wearing thin (04.12.2026)",
-      "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
-    },
-    {
-      "titel": "Gallup: Using AI More Does Not Reassure Workers, Managers Do (09.09.2026)",
-      "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+      "titel": "Fortune: Fed unanimously hikes rates, signals two more next year (09.12.2026)",
+      "url": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/"
     }
   ]
 }
