@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-11",
+  "datum": "2026-12-12",
   "index": 89,
   "uhrzeit": "23:53",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "Die KI-Angst erreicht die Leistungsträger: Nicht der Job steht in Frage, sondern der eigene Wert.",
-    "befund": "In einer Perceptyx-Befragung von 2.426 Beschäftigten in Nordamerika, Europa und Australien fürchten 66 Prozent derjenigen mit der besten KI-Erfahrung, dass ihre Fähigkeiten weniger gebraucht werden – bei den übrigen KI-Nutzern 36 Prozent. 70 Prozent der Vorreiter sorgen sich, dass gute Arbeit der KI statt ihnen zugeschrieben wird.",
-    "fuehrungsimplikation": "Gerade die Menschen, die KI am wirksamsten nutzen, fragen sich: Bin ich noch gebraucht, und sieht jemand meinen Beitrag? Tool-Schulungen beantworten diese Frage nicht. Führung muss sichtbar machen, was der menschliche Anteil an einem Ergebnis ist, erklären, wie sich Rollen verändern, und mitentscheiden lassen, wofür gewonnene Zeit genutzt wird: Mit echter Mitsprache sind 67 Prozent voll engagiert, ohne sie 28 Prozent. Frage für diese Woche: Wem in Ihrem Team haben Sie zuletzt konkret gesagt, welcher Teil eines KI-gestützten Ergebnisses seine oder ihre Leistung war?",
-    "kapitel": "Kapitel 18 (Sinn ist kein Wandschmuck) und Kapitel 20 (Führung, die man teilt)",
-    "quelle": "Perceptyx, 08.12.2026"
+    "titel": "Aufschub statt Abbau: KI kostet weniger Stellen als befürchtet – aber sie hält Einstellungen zurück und baut Rollen um.",
+    "befund": "Gartner zählt für 2026 weltweit 2,2 Millionen durch KI weggefallene und 1,6 Millionen neue Jobs. Dazu kommen 1,3 Millionen Stellen, deren Besetzung Führungskräfte wegen KI aufgeschoben haben – bis 2030 sollen es 5 Millionen sein. Unterm Strich erwartet Gartner bis 2030 ein Plus von 1,7 Millionen Jobs, aber mehr als 20 Prozent aller Jobs werden umgebaut.",
+    "fuehrungsimplikation": "Die eigentliche Bewegung findet nicht in Kündigungen statt, sondern in Entscheidungen, die niemand ausspricht: Stellen bleiben offen, weil man abwartet, was die KI kann. Ein Aufschub ist aber keine Strategie. Wer Einstellungen stillschweigend verschiebt, spart heute und fehlt morgen der Nachwuchs. Führung heißt hier: bewusst entscheiden, welche Rolle sich wie verändert, das dem Team offen sagen und Lernwege für die neuen Aufgaben bauen. Frage für diese Woche: Welche offene Stelle in Ihrem Bereich halten Sie gerade zurück – und haben Sie Ihrem Team gesagt, warum?",
+    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
+    "quelle": "Gartner, 10.11.2026"
   },
   "bani": [
     {
@@ -18,45 +18,49 @@
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "Destatis, 08.12.2026",
-      "befund": "Sehr hoch, unverändert. Die Produktion im Produzierenden Gewerbe sank im Oktober um 2,8 Prozent zum Vormonat, in der Automobilindustrie um 12,3 Prozent – nach einem Plus von 16,6 Prozent im September. Die Erholung im Herbst trägt nicht. Für Führung heißt das: Kostendisziplin und Szenarien beibehalten, auch wenn einzelne Monate Entwarnung signalisieren."
+      "befund": "Sehr hoch, unverändert. Die Produktion im Produzierenden Gewerbe sank im Oktober um 2,8 Prozent zum Vormonat, in der Automobilindustrie um 12,3 Prozent. Die Erholung des Herbstes trägt nicht. Für Führung heißt das: Planung in Szenarien beibehalten und einzelne gute Monate nicht als Wende lesen."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Perceptyx, 08.12.2026",
-      "befund": "Sehr hoch, unverändert. Die Sorge verschiebt sich vom Jobverlust zur Entwertung: 46 Prozent aller KI-Nutzer fürchten, dass ihre Fähigkeiten weniger gebraucht werden, 48 Prozent, dass ihre Leistung der KI zugeschrieben wird. Für Führung heißt das: Anerkennung und Entwicklungsperspektive werden zum Bindungsthema – auch bei den Stärksten im Team."
+      "quelle": "Gallup, 09.09.2026",
+      "befund": "Sehr hoch, unverändert. In den USA hält fast jede fünfte Beschäftigte einen KI-bedingten Jobverlust binnen fünf Jahren für wahrscheinlich. Wer das fürchtet, ist weniger engagiert, häufiger ausgebrannt und öfter auf Jobsuche. Wo Beschäftigte Fürsorge und Respekt erleben, fällt die Sorge deutlich geringer aus. Für Führung heißt das: Das wirksamste Mittel gegen KI-Angst ist die Beziehung zur eigenen Führungskraft."
     },
     {
       "name": "Nichtlinear",
       "wert": 99,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "Federal Reserve via Fortune, 09.12.2026",
-      "befund": "Leicht gestiegen. Die US-Notenbank hat den Leitzins einstimmig auf 4,00 bis 4,25 Prozent angehoben und signalisiert zwei weitere Schritte 2027. Steigende Kapitalkosten treffen auf eine schwache Industrie in Europa. Für Führung heißt das: KI- und Transformationsprojekte mit höheren Zinsen rechnen und nach Wirkung in überschaubarer Zeit priorisieren."
+      "quelle": "Börsen-Zeitung, 10.12.2026",
+      "befund": "Sehr hoch, unverändert. Nach der Zinserhöhung der US-Notenbank und einem vorsichtigen Ausblick von Adobe fiel der DAX am 10. Dezember um 1,4 Prozent, SAP verlor mehr als 3 Prozent. Ein einzelner Ausblick in den USA bewegt europäische Softwarewerte. Für Führung heißt das: KI-Vorhaben brauchen einen messbaren Beitrag zum Ergebnis und ein klares Abbruchkriterium."
     },
     {
       "name": "Unbegreiflich",
-      "wert": 58,
-      "delta": 0,
+      "wert": 59,
+      "delta": 1,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Perceptyx, 08.12.2026",
-      "befund": "Unverändert. Wer am meisten von KI profitiert, ist zugleich am stärksten verunsichert – ein Widerspruch, den einfache Erzählungen von Gewinnern und Verlierern nicht erklären. Führung schafft Orientierung, indem sie im eigenen Team nachfragt, statt Erfolg bei der KI-Nutzung mit Zufriedenheit gleichzusetzen."
+      "quelle": "Gartner, 10.11.2026",
+      "befund": "Leicht gestiegen. Mehr Jobs durch KI, und zugleich Millionen Einstellungen, die nicht stattfinden: Aufgeschobene Stellen tauchen in keiner Abbaustatistik auf. Netto-Plus und tiefer Umbau gelten gleichzeitig. Für Führung heißt das: Nicht auf eindeutige Zahlen warten, sondern die Veränderung der Rollen im eigenen Bereich selbst beobachten und benennen."
     }
   ],
   "quellen": [
     {
-      "titel": "Perceptyx: Employees Getting the Most From AI Are Also More Worried About Their Future (08.12.2026)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417142/0/en/employees-getting-the-most-from-ai-are-also-more-worried-about-their-future-new-perceptyx-research-finds.html"
+      "titel": "Gartner: AI Will Drive a Net Increase of 1.7 Million Jobs by 2030 (10.11.2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-10-gartner-forecasts-artificial-intelligence-will-drive-a-net-increase-of-1-7-million-jobs-by-2030"
+    },
+    {
+      "titel": "Gallup: AI Does Not Reassure Workers; Managers Do (09.09.2026)",
+      "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+    },
+    {
+      "titel": "Börsen-Zeitung: Adobe-Zahlen brocken SAP Abschläge ein (10.12.2026)",
+      "url": "https://www.boersen-zeitung.de/kapitalmaerkte/adobe-zahlen-brocken-sap-abschlaege-ein"
     },
     {
       "titel": "Destatis: Produktion im Oktober 2026: −2,8 % zum Vormonat (08.12.2026)",
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html"
-    },
-    {
-      "titel": "Fortune: Fed unanimously hikes rates, signals two more next year (09.12.2026)",
-      "url": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/"
     }
   ]
 }
