@@ -1,15 +1,15 @@
 {
-  "datum": "2026-12-13",
+  "datum": "2026-12-14",
   "index": 89,
   "uhrzeit": "23:53",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
   "leitsignal": {
-    "titel": "Planung 2027: rund 1 Prozent Wachstum, 3 Prozent Inflation – fast jedes dritte Unternehmen erwartet weniger Personal.",
-    "befund": "Das IW erwartet für 2027 nur noch 1 Prozent Wachstum bei rund 3 Prozent Inflation, das DIW 0,9 Prozent bei 3,2 Prozent. Die Impulse kommen vor allem vom Staat. Fast jedes dritte Unternehmen rechnet laut IW 2027 mit weniger Beschäftigten; die Arbeitslosenquote bleibt bei rund 6,4 Prozent.",
-    "fuehrungsimplikation": "Für viele Teams wird 2027 ein Jahr mit weniger Spielraum: höhere Preise, knappere Budgets, mögliche Stellenstreichungen. Die Versuchung ist groß, darüber zu schweigen, bis alles entschieden ist. Doch Unsicherheit, über die niemand spricht, füllt sich mit Gerüchten. Glaubwürdig führt, wer früh sagt, was feststeht, was offen ist und bis wann entschieden wird – und wer Planung in Szenarien statt in einer Zahl macht. Frage für diese Woche: Was wissen Sie über 2027 schon, das Ihr Team noch nicht von Ihnen gehört hat?",
-    "kapitel": "Kapitel 1 (Die Polykrise ist kein Sonderfall mehr) und Kapitel 12 (Authentizität ist überschätzt, Glaubwürdigkeit nicht)",
-    "quelle": "IW Köln, 05.12.2026; DIW Berlin, 09.12.2026"
+    "titel": "54 Prozent der Finanzchefs wollen KI 2027 über Personal- und Kostenabbau finanzieren – bevor der Nutzen belegt ist.",
+    "befund": "Laut Gartner wollen 54 Prozent der befragten Finanzverantwortlichen die höheren KI-Ausgaben 2027 durch Abbau in Vertrieb und Verwaltung gegenfinanzieren. Zugleich beschränken 35 Prozent der Organisationen KI auf wenige Produktionsbereiche. Gartner warnt: Zu frühe Kürzungen kosten Wissen und untergraben die KI-Rendite.",
+    "fuehrungsimplikation": "Wer Stellen streicht, bevor neue Abläufe tragen, verliert Erfahrungswissen und erzeugt Engpässe – und das Team liest jedes Effizienzprogramm als Ankündigung. Gartner bringt es auf den Punkt: Viele Unternehmen glauben, ein KI-Problem zu haben, haben aber ein Problem mit ihrem Betriebsmodell. Führung heißt hier: erst den Prozess umbauen und den Wert zeigen, dann über Personal entscheiden – und offen sagen, was wegfällt, was entsteht und wer wie qualifiziert wird. Frage für diese Woche: Welcher KI-Einsatz in Ihrem Bereich hat seinen Nutzen schon belegt?",
+    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
+    "quelle": "Gartner, 30.11.2026 und 08.12.2026"
   },
   "bani": [
     {
@@ -17,46 +17,42 @@
       "wert": 99,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "DIW Berlin, 09.12.2026",
-      "befund": "Sehr hoch, unverändert. Das DIW erwartet nach 1,3 Prozent Wachstum 2026 nur noch 0,9 Prozent 2027 und 0,4 Prozent 2028. Die Erholung trägt fast allein der Staat, Unternehmen investieren zu wenig. Für Führung heißt das: Ein gutes Jahr ist kein Fundament. Pläne für 2027 brauchen ein Szenario, in dem der Rückenwind ausbleibt."
+      "quelle": "Gartner, 30.11.2026",
+      "befund": "Sehr hoch, unverändert. Gartner warnt, dass verfrühte Kürzungen in Vertrieb und Verwaltung zu Wissensverlust, Engpässen und Reibung führen, solange KI-gestützte Abläufe noch nicht ausgereift sind. Für Führung heißt das: Eine Organisation, die ihr Erfahrungswissen abbaut, bevor das Neue trägt, wird an genau dieser Stelle brüchig."
     },
     {
       "name": "Ängstlich",
       "wert": 99,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Gallup, 09.09.2026",
-      "befund": "Sehr hoch, unverändert. In den USA hält fast jede fünfte Beschäftigte einen KI-bedingten Jobverlust binnen fünf Jahren für wahrscheinlich. Wer das fürchtet, ist weniger engagiert, häufiger ausgebrannt und öfter auf Jobsuche. Wo Beschäftigte Fürsorge und Respekt erleben, fällt die Sorge deutlich geringer aus. Für Führung heißt das: Das wirksamste Mittel gegen KI-Angst ist die Beziehung zur eigenen Führungskraft."
+      "quelle": "Gartner, 30.11.2026; Gallup, 09.09.2026",
+      "befund": "Sehr hoch, unverändert. Wenn mehr als die Hälfte der Finanzchefs KI über Personalabbau bezahlen will, bekommt die Jobangst eine nachvollziehbare Grundlage. Gallup zeigt zugleich: Wo Beschäftigte Fürsorge und Respekt ihrer Führungskraft erleben, fällt die Sorge vor KI deutlich geringer aus. Für Führung heißt das: Klarheit über Pläne senkt Angst, Beschwichtigung nicht."
     },
     {
       "name": "Nichtlinear",
       "wert": 99,
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "dpa-AFX, 11.12.2026",
-      "befund": "Sehr hoch, unverändert. Der DAX schloss am 11. Dezember bei 25.315,60 Punkten und verlor in der Woche rund 2,3 Prozent. Treiber waren Sorgen um die hohe Schuldenfinanzierung bei KI-Unternehmen und weitere Zinserhöhungen. Für Führung heißt das: Auch KI-Investitionen stehen unter Finanzierungsvorbehalt – jedes Vorhaben braucht einen nachvollziehbaren Weg zur Rendite."
+      "quelle": "Gartner, 08.12.2026",
+      "befund": "Sehr hoch, unverändert. Gartner erwartet, dass bis 2029 rund 70 Prozent der Unternehmen agentische KI im IT-Infrastrukturbetrieb einsetzen – 2025 waren es weniger als 5 Prozent. Für Führung heißt das: Solche Sprünge kündigen sich nicht linear an. Entscheidungsrechte, Haftung und Eskalation für autonome Systeme müssen geklärt sein, bevor sie im Alltag ankommen."
     },
     {
       "name": "Unbegreiflich",
       "wert": 59,
       "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "DIW Berlin, 09.12.2026",
-      "befund": "Unverändert. Wachstum ohne privaten Antrieb, steigende Inflation bei hoher Arbeitslosigkeit und zugleich Fachkräfteengpässe: Die Lage folgt keinem einfachen Muster. Laut DIW sinkt die Arbeitslosenquote erst 2028 spürbar auf 5,9 Prozent. Für Führung heißt das: Personalplanung nicht nach einer einzigen Kennzahl ausrichten, sondern Abbau und Engpass gleichzeitig denken."
+      "quelle": "Gartner, 08.12.2026",
+      "befund": "Unverändert. 31 Prozent der befragten Infrastruktur- und KI-Verantwortlichen nennen den fehlenden messbaren Nutzen als größte Hürde für die Skalierung. Investiert wird trotzdem – oft ohne zu wissen, woran Erfolg zu erkennen ist. Für Führung heißt das: Vor jedem KI-Vorhaben festlegen, welcher Wert entstehen soll und wie er gemessen wird."
     }
   ],
   "quellen": [
     {
-      "titel": "IW Köln: IW-Konjunkturprognose: 2027 nur noch ein Prozent Wachstum (05.12.2026)",
-      "url": "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-iw-konjunkturprognose-2027-nur-noch-ein-prozent-wachstum.html"
+      "titel": "Gartner: Enterprises Risk Undermining AI Returns Through Early SG&A Cuts (30.11.2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining"
     },
     {
-      "titel": "DIW Berlin: Erholung ohne Fundament – Konjunkturprognose Winter 2026 (09.12.2026)",
-      "url": "https://www.diw.de/de/diw_01.c.1028730.de/erholung_ohne_fundament__deutsche_wirtschaft_verliert_nach_kraeftigem_jahr_2026_an_schwung.html"
-    },
-    {
-      "titel": "dpa-AFX via ARIVA: Dax bremst die Talfahrt – Miese Wochenbilanz (11.12.2026)",
-      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
+      "titel": "Gartner: 35 Percent of Organizations Remain Locked in the AI Pilot Phase (08.12.2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
     },
     {
       "titel": "Gallup: AI Does Not Reassure Workers; Managers Do (09.09.2026)",
