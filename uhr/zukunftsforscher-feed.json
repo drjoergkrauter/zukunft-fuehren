@@ -1,9 +1,9 @@
 {
   "datum": "2026-12-14",
-  "index": 89,
-  "uhrzeit": "23:53",
-  "trend": "stabil",
-  "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument, kein Messinstrument. Sie verdichtet öffentlich zugängliche Zukunftsforschung zu einer Lageeinschätzung für Führungskräfte.",
+  "index": 71,
+  "uhrzeit": "23:43",
+  "trend": "steigend",
+  "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
     "titel": "54 Prozent der Finanzchefs wollen KI 2027 über Personal- und Kostenabbau finanzieren – bevor der Nutzen belegt ist.",
     "befund": "Laut Gartner wollen 54 Prozent der befragten Finanzverantwortlichen die höheren KI-Ausgaben 2027 durch Abbau in Vertrieb und Verwaltung gegenfinanzieren. Zugleich beschränken 35 Prozent der Organisationen KI auf wenige Produktionsbereiche. Gartner warnt: Zu frühe Kürzungen kosten Wissen und untergraben die KI-Rendite.",
@@ -14,35 +14,35 @@
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 99,
+      "wert": 64,
       "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "Gartner, 30.11.2026",
-      "befund": "Sehr hoch, unverändert. Gartner warnt, dass verfrühte Kürzungen in Vertrieb und Verwaltung zu Wissensverlust, Engpässen und Reibung führen, solange KI-gestützte Abläufe noch nicht ausgereift sind. Für Führung heißt das: Eine Organisation, die ihr Erfahrungswissen abbaut, bevor das Neue trägt, wird an genau dieser Stelle brüchig."
+      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; Gartner, 30.11.2026",
+      "befund": "Erhöht, aber klar unter Krisenniveau. Das Geschäftsklima der Industrie hat sich seit Jahresbeginn deutlich erholt (Saldo −7,3 im Oktober nach −17,5 im Januar), liegt aber weiter unter dem Normalniveau der Jahre 2015–2019. Gartner warnt zudem, dass verfrühte Kürzungen Wissen kosten. Für Führung heißt das: Die Erholung nutzen, um Reserven aufzubauen – nicht, um Puffer abzubauen."
     },
     {
       "name": "Ängstlich",
-      "wert": 99,
-      "delta": 0,
+      "wert": 72,
+      "delta": 1,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "Gartner, 30.11.2026; Gallup, 09.09.2026",
-      "befund": "Sehr hoch, unverändert. Wenn mehr als die Hälfte der Finanzchefs KI über Personalabbau bezahlen will, bekommt die Jobangst eine nachvollziehbare Grundlage. Gallup zeigt zugleich: Wo Beschäftigte Fürsorge und Respekt ihrer Führungskraft erleben, fällt die Sorge vor KI deutlich geringer aus. Für Führung heißt das: Klarheit über Pläne senkt Angst, Beschwichtigung nicht."
+      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026; NIQ/GfK, 26.11.2026; Gartner, 30.11.2026",
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau, das GfK-Konsumklima für Dezember bei −30,2. Neu: 54 Prozent der befragten Finanzverantwortlichen wollen KI über Personalabbau bezahlen – das gibt Jobsorgen eine konkrete Grundlage. Für Führung heißt das: Klarheit über Pläne senkt Angst, Beschwichtigung nicht."
     },
     {
       "name": "Nichtlinear",
-      "wert": 99,
+      "wert": 58,
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "Gartner, 08.12.2026",
-      "befund": "Sehr hoch, unverändert. Gartner erwartet, dass bis 2029 rund 70 Prozent der Unternehmen agentische KI im IT-Infrastrukturbetrieb einsetzen – 2025 waren es weniger als 5 Prozent. Für Führung heißt das: Solche Sprünge kündigen sich nicht linear an. Entscheidungsrechte, Haftung und Eskalation für autonome Systeme müssen geklärt sein, bevor sie im Alltag ankommen."
+      "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten stieg im November auf durchschnittlich 23,7 Punkte, im Dreimonatsmittel liegt sie mit 18,8 aber nur wenig über dem Normalniveau. Ausschläge kommen in Schüben, nicht als Dauerzustand. Für Führung heißt das: Pläne mit Auslösepunkten versehen – wer vorher festlegt, ab wann umgesteuert wird, reagiert im Schub schneller."
     },
     {
       "name": "Unbegreiflich",
-      "wert": 59,
+      "wert": 88,
       "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Gartner, 08.12.2026",
-      "befund": "Unverändert. 31 Prozent der befragten Infrastruktur- und KI-Verantwortlichen nennen den fehlenden messbaren Nutzen als größte Hürde für die Skalierung. Investiert wird trotzdem – oft ohne zu wissen, woran Erfolg zu erkennen ist. Für Führung heißt das: Vor jedem KI-Vorhaben festlegen, welcher Wert entstehen soll und wie er gemessen wird."
+      "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten – fast fünfmal so hoch wie im Mittel der Jahre 2015–2019 und über dem Niveau der Energiekrise 2022. Für Führung heißt das: Nicht auf Klarheit von außen warten. Entscheidungen in Szenarien treffen und offen sagen, wovon sie abhängen."
     }
   ],
   "quellen": [
@@ -55,8 +55,24 @@
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
     },
     {
-      "titel": "Gallup: AI Does Not Reassure Workers; Managers Do (09.09.2026)",
-      "url": "https://www.gallup.com/workplace/713231/ai-not-reassure-workers-managers-do.aspx"
+      "titel": "NIQ/GfK: Konsumklima – Kaum Aufhellung vor Weihnachten (26.11.2026)",
+      "url": "https://nielseniq.com/global/de/news-center/2026/konsumklima-konsumklima-kaum-aufhellung-vor-weihnachten/"
+    },
+    {
+      "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
+      "url": "https://fred.stlouisfed.org/series/BSCICP02DEM460S"
+    },
+    {
+      "titel": "OECD via FRED: Verbrauchervertrauen Deutschland (CSCICP02DEM460S)",
+      "url": "https://fred.stlouisfed.org/series/CSCICP02DEM460S"
+    },
+    {
+      "titel": "CBOE via FRED: Volatilitätsindex VIX (VIXCLS)",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS"
+    },
+    {
+      "titel": "Baker/Bloom/Davis via FRED: Economic Policy Uncertainty Index Deutschland (DEEPUINDXM)",
+      "url": "https://fred.stlouisfed.org/series/DEEPUINDXM"
     }
   ]
 }
