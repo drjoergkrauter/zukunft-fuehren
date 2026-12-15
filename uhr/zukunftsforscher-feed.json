@@ -1,32 +1,32 @@
 {
-  "datum": "2026-12-14",
+  "datum": "2026-12-15",
   "index": 71,
   "uhrzeit": "23:43",
-  "trend": "steigend",
+  "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "54 Prozent der Finanzchefs wollen KI 2027 über Personal- und Kostenabbau finanzieren – bevor der Nutzen belegt ist.",
-    "befund": "Laut Gartner wollen 54 Prozent der befragten Finanzverantwortlichen die höheren KI-Ausgaben 2027 durch Abbau in Vertrieb und Verwaltung gegenfinanzieren. Zugleich beschränken 35 Prozent der Organisationen KI auf wenige Produktionsbereiche. Gartner warnt: Zu frühe Kürzungen kosten Wissen und untergraben die KI-Rendite.",
-    "fuehrungsimplikation": "Wer Stellen streicht, bevor neue Abläufe tragen, verliert Erfahrungswissen und erzeugt Engpässe – und das Team liest jedes Effizienzprogramm als Ankündigung. Gartner bringt es auf den Punkt: Viele Unternehmen glauben, ein KI-Problem zu haben, haben aber ein Problem mit ihrem Betriebsmodell. Führung heißt hier: erst den Prozess umbauen und den Wert zeigen, dann über Personal entscheiden – und offen sagen, was wegfällt, was entsteht und wer wie qualifiziert wird. Frage für diese Woche: Welcher KI-Einsatz in Ihrem Bereich hat seinen Nutzen schon belegt?",
-    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
-    "quelle": "Gartner, 30.11.2026 und 08.12.2026"
+    "titel": "Nur 39 % der Beschäftigten über 50 trauen sich Arbeit bis 67 zu. Wer Wertschätzung erlebt, sieht sich länger im Beruf.",
+    "befund": "Laut WSI wollen Beschäftigte über 50 im Schnitt bis 63,3 Jahre arbeiten, planen bis 64,7 und könnten nach eigener Einschätzung bis 65,3. Bis 63 halten 87 Prozent für machbar, bis 67 nur 39 Prozent. Wer Wertschätzung, Spielraum und Unterstützung erlebt, kann sich einen längeren Verbleib vorstellen; hohe Belastung geht mit niedrigeren Werten einher. Befragt wurden gut 1.500 Beschäftigte.",
+    "fuehrungsimplikation": "Zwischen Wollen und Können liegen im Schnitt zwei Jahre. Über dieses Erfahrungswissen entscheidet nicht nur das Rentenrecht, sondern auch der Arbeitsalltag: Wird gute Arbeit gesehen? Können Menschen mitentscheiden? Ist die Last tragbar? 80 Prozent derer, die vor dem gesetzlichen Rentenalter aufhören wollen, nennen mindestens eine Verbesserung, die sie länger halten könnte. Führung heißt hier: früh fragen, nicht erst beim Abschiedsgespräch – und Aufgaben, Tempo und Verantwortung gemeinsam anpassen. Frage für diese Woche: Mit wem über 50 in Ihrem Team haben Sie zuletzt darüber gesprochen, was ihn oder sie gern länger bleiben ließe?",
+    "kapitel": "Kapitel 18 (Sinn ist kein Wandschmuck) und Kapitel 20 (Führung, die man teilt)",
+    "quelle": "WSI / Hans-Böckler-Stiftung, 02.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 64,
-      "delta": 0,
+      "wert": 65,
+      "delta": 1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; Gartner, 30.11.2026",
-      "befund": "Erhöht, aber klar unter Krisenniveau. Das Geschäftsklima der Industrie hat sich seit Jahresbeginn deutlich erholt (Saldo −7,3 im Oktober nach −17,5 im Januar), liegt aber weiter unter dem Normalniveau der Jahre 2015–2019. Gartner warnt zudem, dass verfrühte Kürzungen Wissen kosten. Für Führung heißt das: Die Erholung nutzen, um Reserven aufzubauen – nicht, um Puffer abzubauen."
+      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; Britische Regierung, 14.12.2026",
+      "befund": "Erhöht. Das Geschäftsklima der Industrie hat sich seit Jahresbeginn erholt (Saldo −7,3 im Oktober), liegt aber unter dem Normalniveau. Neu: London schreibt einen Cyberangriff vom Juni auf den britischen Energiesektor „fast sicher“ dem russischen Geheimdienst FSB zu. Die Wirkung war begrenzt, die Versorgung nie bedroht. Für Führung heißt das: Den Ausfall von Strom und IT üben, bevor er eintritt."
     },
     {
       "name": "Ängstlich",
       "wert": 72,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026; NIQ/GfK, 26.11.2026; Gartner, 30.11.2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau, das GfK-Konsumklima für Dezember bei −30,2. Neu: 54 Prozent der befragten Finanzverantwortlichen wollen KI über Personalabbau bezahlen – das gibt Jobsorgen eine konkrete Grundlage. Für Führung heißt das: Klarheit über Pläne senkt Angst, Beschwichtigung nicht."
+      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026; NIQ/GfK, 26.11.2026; ifo, 14.12.2026",
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau, das GfK-Konsumklima für Dezember bei −30,2. Neu: Das ifo Institut erwartet die Arbeitslosenquote 2027 bei 6,4 statt 6,0 Prozent; die Zahl der Erwerbstätigen sinkt demnach um weitere 90.000. Für Führung heißt das: Sagen Sie früh, welche Stellen sicher sind und wo Sie es noch nicht wissen."
     },
     {
       "name": "Nichtlinear",
@@ -47,12 +47,16 @@
   ],
   "quellen": [
     {
-      "titel": "Gartner: Enterprises Risk Undermining AI Returns Through Early SG&A Cuts (30.11.2026)",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining"
+      "titel": "Hans-Böckler-Stiftung/WSI: Qualität der Arbeit ist ein wichtiger Faktor (02.12.2026)",
+      "url": "https://www.boeckler.de/de/pressemitteilungen-2675-qualitaet-der-arbeit-ist-ein-wichtiger-faktor-80676.htm"
     },
     {
-      "titel": "Gartner: 35 Percent of Organizations Remain Locked in the AI Pilot Phase (08.12.2026)",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+      "titel": "ifo Institut senkt Prognose: Hohe Energiepreise bremsen Erholung (14.12.2026)",
+      "url": "https://www.ifo.de/pressemitteilung/2026-12-14/ifo-institut-senkt-prognose-hohe-energiepreise-bremsen-erholung"
+    },
+    {
+      "titel": "GOV.UK: UK sanctions Russian spies behind cyber-attack on Britain (14.12.2026)",
+      "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
     },
     {
       "titel": "NIQ/GfK: Konsumklima – Kaum Aufhellung vor Weihnachten (26.11.2026)",
