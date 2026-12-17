@@ -1,32 +1,32 @@
 {
-  "datum": "2026-12-16",
-  "index": 71,
-  "uhrzeit": "23:43",
-  "trend": "stabil",
+  "datum": "2026-12-17",
+  "index": 70,
+  "uhrzeit": "23:42",
+  "trend": "fallend",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "95 % nutzen KI bei der Arbeit, aber nur 35 % erleben neu gestaltete Abläufe. Die Lücke liegt in der Führung.",
-    "befund": "Laut EY nutzen 95 Prozent der Beschäftigten KI bei der Arbeit, 68 Prozent täglich (2024: 23 Prozent). Aber nur 35 Prozent haben erlebt, dass Abläufe rund um KI neu gestaltet wurden, und nur 46 Prozent verstehen die KI-Strategie ihrer Organisation. 58 Prozent sagen, die Arbeit von KI-Agenten zu prüfen koste mehr Mühe, als sie selbst zu erledigen. Befragt: 21.500 Beschäftigte in über 70 Ländern.",
-    "fuehrungsimplikation": "Werkzeuge einführen ist der leichte Teil. Wirkung entsteht erst, wenn ein Ablauf neu gedacht wird: Welche Schritte entfallen? Wer entscheidet? Wer prüft, und wie viel Prüfung ist wirklich nötig? Bleibt der alte Ablauf stehen, kommt KI als zusätzliche Last obendrauf. Das können Teams nicht allein lösen, denn es geht um Zuständigkeiten, Zeit und Prioritäten. Auch Lernen braucht Raum: 68 Prozent halten KI-Weiterbildung für wichtig, nur 50 Prozent haben regelmäßig Zeit dafür. Frage für diese Woche: Welchen einen Ablauf gestalten Sie im Januar mit Ihrem Team neu – und was lassen Sie dafür weg?",
-    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
-    "quelle": "EY, Work Reimagined Study 2026, 09.12.2026"
+    "titel": "92 % der Organisationen nutzen KI, aber nur 41 % haben feste Regeln dafür. Es fehlt an klarer Verantwortung.",
+    "befund": "Laut Gartner setzen 92 Prozent der Organisationen KI in mindestens einem Geschäftsprozess ein. Einen formalen Rahmen für Regeln und Aufsicht haben nur 41 Prozent. 44 Prozent fehlen verpflichtende KI-Schulungen, die zur jeweiligen Rolle passen. Nur 15 Prozent erfassen Nutzen, Gesamtkosten und künftige Kosten zusammen. Befragt wurden 697 KI-Verantwortliche im Juli und August 2026.",
+    "fuehrungsimplikation": "Regeln für KI sind keine Aufgabe der IT allein. Wer KI einsetzt, muss sagen können: Wer verantwortet das Ergebnis? Welchen Nutzen erwarten wir? Was kostet es wirklich, einschließlich Prüfung und Schulung? Fehlen diese Antworten, entscheidet am Ende das Bauchgefühl, ob ein Vorhaben weiterläuft. Gute Regeln müssen nicht bremsen: Teams, die sich bewährt haben, können schnellere Freigaben bekommen. 74 Prozent nutzen das noch nicht. Frage für diese Woche: Können Sie für jeden KI-Einsatz in Ihrem Bereich eine verantwortliche Person, den Nutzen und die Kosten nennen – und welchen würden Sie beenden, wenn nicht?",
+    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 20 (Führung, die man teilt)",
+    "quelle": "Gartner, Pressemitteilung, 14.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 65,
-      "delta": 0,
+      "wert": 64,
+      "delta": -1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; BIBB/IAB, 15.12.2026",
-      "befund": "Erhöht. Das Geschäftsklima der Industrie hat sich seit Jahresbeginn erholt (Saldo −7,3 im Oktober), liegt aber unter dem Normalniveau. Neu: BIBB und IAB erwarten bis 2045 rund 2,5 Millionen Erwerbspersonen weniger als 2025. Die Nettozuwanderung setzen sie mit 140.000 pro Jahr an, zuvor waren es 270.000. Für Führung heißt das: Personalplanung nicht auf Zuzug stützen, sondern im Betrieb qualifizieren und halten."
+      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; S&P Global/HCOB, 16.12.2026",
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie hat sich seit Jahresbeginn erholt (Saldo −7,3 im Oktober), liegt aber unter dem Normalniveau. Der Einkaufsmanagerindex fiel im Dezember von 55,9 auf 53,1 Punkte: Die Wirtschaft wächst weiter, aber langsamer. Die Industrieaufträge sanken erstmals seit sieben Monaten. Für Führung heißt das: Vorsichtig planen, ohne zu bremsen – und Reserven bei Personal und Lieferanten prüfen."
     },
     {
       "name": "Ängstlich",
-      "wert": 72,
-      "delta": 0,
+      "wert": 71,
+      "delta": -1,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026; NIQ/GfK, 26.11.2026; EY, 09.12.2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau, das GfK-Konsumklima für Dezember bei −30,2. Neu: Weltweit glauben nur noch 70 Prozent der Beschäftigten, dass ihre Fähigkeiten in drei Jahren noch gefragt sind; 2025 waren es 76 Prozent. Für Führung heißt das: Sprechen Sie mit jedem im Team konkret darüber, welche Fähigkeiten wichtiger werden – und geben Sie Zeit zum Lernen."
+      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026; NIQ/GfK, 26.11.2026",
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau, das GfK-Konsumklima für Dezember bei −30,2. Ein neuer belastender Befund kam heute nicht hinzu. Für Führung heißt das: Sorgen verschwinden nicht, weil niemand sie anspricht. Sagen Sie Ihrem Team, was sich 2027 durch KI ändern soll, was bleibt und was Sie selbst noch nicht wissen."
     },
     {
       "name": "Nichtlinear",
@@ -38,21 +38,25 @@
     },
     {
       "name": "Unbegreiflich",
-      "wert": 88,
-      "delta": 0,
+      "wert": 87,
+      "delta": -1,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
-      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten – fast fünfmal so hoch wie im Mittel der Jahre 2015–2019 und über dem Niveau der Energiekrise 2022. Für Führung heißt das: Nicht auf Klarheit von außen warten. Entscheidungen in Szenarien treffen und offen sagen, wovon sie abhängen."
+      "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026; Rat der EU, 09.12.2026",
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Entlastend: Die EU und Indien haben am 16.12. ihr Freihandelsabkommen unterzeichnet. Indien senkt oder streicht Zölle auf 96,6 Prozent der EU-Warenexporte; das EU-Parlament muss noch zustimmen. Für Führung heißt das: Prüfen Sie jetzt, ob Indien als Markt oder Lieferland passt."
     }
   ],
   "quellen": [
     {
-      "titel": "EY: AI is everywhere, but value is lost where work hasn’t been redesigned (09.12.2026)",
-      "url": "https://www.ey.com/en_nl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+      "titel": "Gartner: Only 41% of Organizations Have a Formal AI Governance Framework (14.12.2026)",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework"
     },
     {
-      "titel": "BIBB/IAB: Weniger Arbeitskräfte – berufliche Qualifizierung als Schlüssel (15.12.2026)",
-      "url": "https://idw-online.de/de/news882724"
+      "titel": "Rat der EU: Freihandelsabkommen EU–Indien (09.12.2026)",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+    },
+    {
+      "titel": "Reuters: Einkaufsmanagerindex Deutschland Dezember (16.12.2026)",
+      "url": "https://www.investing.com/news/economic-indicators/german-business-activity-growth-slows-in-december-pmi-shows-5089201"
     },
     {
       "titel": "NIQ/GfK: Konsumklima – Kaum Aufhellung vor Weihnachten (26.11.2026)",
