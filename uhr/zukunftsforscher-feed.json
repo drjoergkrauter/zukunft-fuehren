@@ -1,66 +1,66 @@
 {
-  "datum": "2026-12-18",
+  "datum": "2026-12-20",
   "index": 71,
   "uhrzeit": "23:43",
-  "trend": "steigend",
+  "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "6,4 Millionen Menschen sind pflegebedürftig, 87 % leben zu Hause. Pflege wird zur Führungsaufgabe.",
-    "befund": "Ende 2025 waren in Deutschland gut 6,4 Millionen Menschen pflegebedürftig, 740.000 mehr als zwei Jahre zuvor (+13 Prozent). 5,6 Millionen von ihnen wurden zu Hause versorgt. 3,7 Millionen erhielten nur Pflegegeld, wurden also überwiegend von Angehörigen gepflegt: ein Plus von 18 Prozent. Ambulante Dienste versorgten dagegen nur 0,6 Prozent mehr Menschen.",
-    "fuehrungsimplikation": "Der Zuwachs landet vor allem in den Familien. Wie viele Pflegende berufstätig sind, sagt die Statistik nicht. Rechnen Sie aber damit, dass es auch in Ihrem Team Menschen gibt, die vor oder nach der Arbeit pflegen und nicht darüber sprechen. Warten Sie nicht auf den ersten Ausfall. Sagen Sie offen, dass Pflege ein Thema sein darf. Klären Sie, welche Arbeitszeiten beweglich sind und wer wen vertritt. Nennen Sie eine feste Ansprechperson. Niemand sollte aus Sorge um die eigene Laufbahn schweigen. Frage für diese Woche: Wüssten Sie, wenn jemand in Ihrem Team einen Angehörigen pflegt – und was könnten Sie dann konkret anbieten?",
-    "kapitel": "Kapitel 3 (Gesellschaft im Bruch) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
-    "quelle": "Statistisches Bundesamt, Pflegestatistik 2025, 17.12.2026"
+    "titel": "EU-Vorschlag: Über Kündigungen soll immer ein Mensch entscheiden, nie ein Algorithmus.",
+    "befund": "Die EU-Kommission hat am 15. Dezember den Quality Jobs Act vorgeschlagen. Algorithmen dürften danach nicht mehr über Kündigungen oder schwere Disziplinarmaßnahmen entscheiden. Beschäftigte könnten eine Erklärung und eine menschliche Prüfung verlangen. Rund 48 Millionen Beschäftigte in der EU werden nach Schätzung intensiv durch Algorithmen gesteuert. Parlament und Rat beraten nun.",
+    "fuehrungsimplikation": "Noch ist das ein Vorschlag. Nach einem Beschluss hätten die Staaten zwei Jahre Zeit für die Umsetzung. Die Frage dahinter stellt sich schon heute: Wer entscheidet bei Ihnen wirklich, wenn ein System Leistung bewertet, Schichten verteilt oder Bewerbungen sortiert? Ein Klick auf „Bestätigen“ ist noch keine Entscheidung. Benennen Sie für jedes dieser Systeme eine verantwortliche Person. Sie muss die Gründe kennen, abweichen dürfen und das Ergebnis erklären können. Frage für diese Woche: Welche Entscheidung über Menschen könnten Sie heute nicht begründen, ohne auf das System zu verweisen?",
+    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 11 (Macht)",
+    "quelle": "Europäische Kommission, Vorschlag Quality Jobs Act, 15.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 66,
-      "delta": 2,
+      "wert": 65,
+      "delta": -1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; EZB, 17.12.2026",
-      "befund": "Erhöht. Das Geschäftsklima der Industrie liegt mit einem Saldo von −7,3 (Oktober) unter dem Normalniveau. Neu belastend: Die EZB hebt den Einlagesatz zum 23.12. auf 2,75 Prozent und erwartet auch für 2027 eine Inflation von 3,1 Prozent. Kredite bleiben damit teuer, Kosten steigen weiter. Für Führung heißt das: Rechnen Sie Budgets und Investitionen für 2027 mit diesen Werten durch und legen Sie fest, was Vorrang hat."
+      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; Destatis, 18.12.2026",
+      "befund": "Erhöht. Das Geschäftsklima der Industrie liegt mit einem Saldo von −7,3 (Oktober) unter dem Normalniveau. Neu belastend: Die Erzeugerpreise lagen im November 8,5 Prozent über dem Vorjahr, der stärkste Anstieg seit Februar 2023. Haupttreiber ist Energie. Für Führung heißt das: Prüfen Sie vor dem Jahresstart, welche Lieferverträge neu zu verhandeln sind und welche Preise Sie Ihren Kunden erklären müssen."
     },
     {
       "name": "Ängstlich",
       "wert": 71,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer belastender Befund kam heute nicht hinzu. Für Führung heißt das: Unsicherheit macht auch vor den Feiertagen keine Pause. Sagen Sie Ihrem Team vor dem Jahreswechsel, was 2027 sicher ist, was noch offen ist und wann Sie wieder informieren."
+      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026; YouGov, 14.12.2026",
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Eine Umfrage zeigt zwei Seiten: 65 Prozent erwarten 2027 ein schlechtes Jahr für Deutschland, aber 49 Prozent ein gutes für sich selbst. Für Führung heißt das: Die große Lage können Sie nicht ändern, den eigenen Bereich können Sie erklären. Sagen Sie zum Jahresstart, was bei Ihnen sicher ist und was offen bleibt."
     },
     {
       "name": "Nichtlinear",
       "wert": 59,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "VIX (CBOE), Monatsmittel Nov. 2026; LRT, 17.12.2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Neu belastend: Nach einem Cyberangriff auf den polnischen Konzern Orlen schlossen vorübergehend alle 30 Tankstellen in Litauen. Die Raffinerien liefen weiter. Für Führung heißt das: Klären Sie vor den Feiertagen, was ohne IT laufen muss und wer dann entscheidet."
+      "quelle": "VIX (CBOE), Monatsmittel Nov. 2026; Türkiye Today, 19.12.2026",
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Neu belastend: Drohnen trafen am 18.12. drei Handelsschiffe vor Rumänien. Das Land macht Russland verantwortlich, das Angriffe auf NATO-Staaten bestreitet. Für Führung heißt das: Klären Sie, welche Ihrer Lieferungen an einer einzigen Route hängen und welcher Ersatz bereitsteht."
     },
     {
       "name": "Unbegreiflich",
       "wert": 88,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
-      "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026; Bundestag, 17.12.2026",
-      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Der Bundestag hat das Reservestärkungsgesetz beschlossen: Reservisten können zu Übungen verpflichtet werden, je nach Dienstzeit höchstens drei bis zwölf Wochen im Jahr. Für Führung heißt das: Regeln Sie Vertretungen für Schlüsselrollen, bevor ein Bescheid kommt."
+      "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund, der das Bild klar verschiebt, kam nicht hinzu. Für Führung heißt das: Planen Sie 2027 in Szenarien statt mit einer einzigen Zahl. Legen Sie fest, bei welchem Signal Sie den Plan ändern und wer das entscheidet."
     }
   ],
   "quellen": [
     {
-      "titel": "Destatis: 6,4 Millionen Pflegebedürftige zum Jahresende 2025 (17.12.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html"
+      "titel": "EU-Kommission: Vorschlag Quality Jobs Act (15.12.2026)",
+      "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
     },
     {
-      "titel": "EZB: Geldpolitische Beschlüsse (17.12.2026)",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html"
+      "titel": "Destatis: Erzeugerpreise im November 2026 (18.12.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html"
     },
     {
-      "titel": "finanzen.net: Bundestag beschließt Pflichtübungen für Reservisten (17.12.2026)",
-      "url": "https://www.finanzen.net/nachricht/aktien/bundestag-beschliesst-pflichtuebungen-fuer-reservisten-16123818"
+      "titel": "YouGov: Aussichten für 2027 (14.12.2026)",
+      "url": "https://yougov.com/de-de/artikel/56160-yougov-sonntagsfrage-abstand-zwischen-afd-und-union-schrumpft-zwei-drittel-erwarten-ein-schlechtes-jahr-2027-fur-deutschland"
     },
     {
-      "titel": "LRT: Orlen schließt Tankstellen in Litauen nach Cyberangriff (17.12.2026)",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland"
+      "titel": "Türkiye Today: Drohnen treffen drei Schiffe vor Rumänien (19.12.2026)",
+      "url": "https://www.turkiyetoday.com/world/romania-says-drones-that-hit-3-ships-were-undoubtedly-russian-3234874"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
