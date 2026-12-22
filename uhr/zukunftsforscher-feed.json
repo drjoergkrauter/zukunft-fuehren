@@ -1,40 +1,40 @@
 {
-  "datum": "2026-12-20",
-  "index": 71,
-  "uhrzeit": "23:43",
-  "trend": "stabil",
+  "datum": "2026-12-22",
+  "index": 70,
+  "uhrzeit": "23:42",
+  "trend": "fallend",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "EU-Vorschlag: Über Kündigungen soll immer ein Mensch entscheiden, nie ein Algorithmus.",
-    "befund": "Die EU-Kommission hat am 15. Dezember den Quality Jobs Act vorgeschlagen. Algorithmen dürften danach nicht mehr über Kündigungen oder schwere Disziplinarmaßnahmen entscheiden. Beschäftigte könnten eine Erklärung und eine menschliche Prüfung verlangen. Rund 48 Millionen Beschäftigte in der EU werden nach Schätzung intensiv durch Algorithmen gesteuert. Parlament und Rat beraten nun.",
-    "fuehrungsimplikation": "Noch ist das ein Vorschlag. Nach einem Beschluss hätten die Staaten zwei Jahre Zeit für die Umsetzung. Die Frage dahinter stellt sich schon heute: Wer entscheidet bei Ihnen wirklich, wenn ein System Leistung bewertet, Schichten verteilt oder Bewerbungen sortiert? Ein Klick auf „Bestätigen“ ist noch keine Entscheidung. Benennen Sie für jedes dieser Systeme eine verantwortliche Person. Sie muss die Gründe kennen, abweichen dürfen und das Ergebnis erklären können. Frage für diese Woche: Welche Entscheidung über Menschen könnten Sie heute nicht begründen, ohne auf das System zu verweisen?",
-    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 11 (Macht)",
-    "quelle": "Europäische Kommission, Vorschlag Quality Jobs Act, 15.12.2026"
+    "titel": "KI-Agenten bedienen jetzt den Rechner in Echtzeit – wer legt fest, was sie selbst tun dürfen?",
+    "befund": "OpenAI hat am 14. Dezember „Skydive“ vorgestellt. ChatGPT bedient so per Sprache oder Text den Mac, seit 18. Dezember auch Windows. Eine Testaufgabe dauerte laut Hersteller rund 2 statt 11 Minuten. Vor manchen Schritten, etwa dem Senden einer Nachricht oder endgültigem Löschen, hält das System kurz an. Für Pro-Nutzer in der EU ist es noch nicht freigegeben, für bestimmte Business-Konten schon.",
+    "fuehrungsimplikation": "Bisher haben Mitarbeitende der KI einen Auftrag gegeben und das Ergebnis geprüft. Jetzt klickt die Maschine mit, Schritt für Schritt, auf denselben Bildschirmen und mit denselben Zugängen. Ein kurzes Innehalten des Systems ersetzt keine Regel. Legen Sie fest, was ein Agent in Ihrem Bereich selbst tun darf, was nur nach Bestätigung und was nie, etwa Zahlungen, Nachrichten an Kunden oder das Löschen von Daten. Und klären Sie, wer im Zweifel stoppt. Frage für diese Woche: Welche Handlung an Ihrem Rechner würden Sie keinem Kollegen ohne Rückfrage überlassen – und warum dann einer Maschine?",
+    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
+    "quelle": "OpenAI, Meet Skydive, 14.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 65,
-      "delta": -1,
+      "wert": 63,
+      "delta": -2,
       "kurz": "Wirkt stabil, bricht plötzlich.",
-      "quelle": "OECD, Geschäftsklima Industrie, Okt. 2026; Destatis, 18.12.2026",
-      "befund": "Erhöht. Das Geschäftsklima der Industrie liegt mit einem Saldo von −7,3 (Oktober) unter dem Normalniveau. Neu belastend: Die Erzeugerpreise lagen im November 8,5 Prozent über dem Vorjahr, der stärkste Anstieg seit Februar 2023. Haupttreiber ist Energie. Für Führung heißt das: Prüfen Sie vor dem Jahresstart, welche Lieferverträge neu zu verhandeln sind und welche Preise Sie Ihren Kunden erklären müssen."
+      "quelle": "OECD, Geschäftsklima Industrie, Nov. 2026",
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie ist im November auf einen Saldo von −9,1 gefallen (Oktober −7,5) und liegt damit unter dem Normalniveau. Der Rückschlag ist klein, zeigt aber: Die Erholung ist nicht gesichert. Für Führung heißt das: Planen Sie Vorhaben für das erste Quartal mit einem festen Haltepunkt, an dem Sie anhand der Auftragslage neu entscheiden."
     },
     {
       "name": "Ängstlich",
       "wert": 71,
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
-      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026; YouGov, 14.12.2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Eine Umfrage zeigt zwei Seiten: 65 Prozent erwarten 2027 ein schlechtes Jahr für Deutschland, aber 49 Prozent ein gutes für sich selbst. Für Führung heißt das: Die große Lage können Sie nicht ändern, den eigenen Bereich können Sie erklären. Sagen Sie zum Jahresstart, was bei Ihnen sicher ist und was offen bleibt."
+      "quelle": "OECD, Verbrauchervertrauen, Okt. 2026",
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund, der das Bild verschiebt, kam nicht hinzu. Für Führung heißt das: Fragen Sie vor dem Jahreswechsel nach, was Ihr Team beschäftigt, und antworten Sie konkret statt beruhigend. Wer sagt, was sicher ist und was offen bleibt, schafft mehr Vertrauen als jede Zuversichtsformel."
     },
     {
       "name": "Nichtlinear",
-      "wert": 59,
-      "delta": 0,
+      "wert": 58,
+      "delta": -1,
       "kurz": "Kleine Ursache, große Wirkung.",
-      "quelle": "VIX (CBOE), Monatsmittel Nov. 2026; Türkiye Today, 19.12.2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Neu belastend: Drohnen trafen am 18.12. drei Handelsschiffe vor Rumänien. Das Land macht Russland verantwortlich, das Angriffe auf NATO-Staaten bestreitet. Für Führung heißt das: Klären Sie, welche Ihrer Lieferungen an einer einzigen Route hängen und welcher Ersatz bereitsteht."
+      "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Die Lage im Schwarzen Meer bleibt angespannt, ein neues Ereignis mit breiter Wirkung kam nicht hinzu. Für Führung heißt das: Halten Sie die Notfallpläne für Lieferwege über die Feiertage aktuell und klären Sie, wer in dieser Zeit entscheidet."
     },
     {
       "name": "Unbegreiflich",
@@ -47,20 +47,8 @@
   ],
   "quellen": [
     {
-      "titel": "EU-Kommission: Vorschlag Quality Jobs Act (15.12.2026)",
-      "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
-    },
-    {
-      "titel": "Destatis: Erzeugerpreise im November 2026 (18.12.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html"
-    },
-    {
-      "titel": "YouGov: Aussichten für 2027 (14.12.2026)",
-      "url": "https://yougov.com/de-de/artikel/56160-yougov-sonntagsfrage-abstand-zwischen-afd-und-union-schrumpft-zwei-drittel-erwarten-ein-schlechtes-jahr-2027-fur-deutschland"
-    },
-    {
-      "titel": "Türkiye Today: Drohnen treffen drei Schiffe vor Rumänien (19.12.2026)",
-      "url": "https://www.turkiyetoday.com/world/romania-says-drones-that-hit-3-ships-were-undoubtedly-russian-3234874"
+      "titel": "OpenAI: Meet Skydive (14.12.2026)",
+      "url": "https://openai.com/index/meet-skydive/"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
