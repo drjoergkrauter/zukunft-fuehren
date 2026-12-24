@@ -1,24 +1,24 @@
 {
-  "datum": "2026-12-23",
+  "datum": "2026-12-24",
   "index": 70,
   "uhrzeit": "23:42",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "Die Erholung erreicht den Arbeitsmarkt nicht – Abbau und Nachwuchs gehören in eine Entscheidung",
-    "befund": "Das ifo-Beschäftigungsbarometer ist im Dezember auf 93,4 Punkte gefallen (November 94,7), zum zweiten Mal in Folge. Das Geschäftsklima steigt dagegen seit Monaten. Vor allem Industrie und Autobranche planen weniger Personal; Elektroindustrie, Ingenieurbüros sowie Rechts- und Steuerberatung suchen weiter. ifo erwartet auch Anfang 2027 Stellenabbau in vielen Branchen.",
-    "fuehrungsimplikation": "Viele Unternehmen erwarten Erholung, aber ohne mehr Personal. Wer jetzt Stellen streicht, streicht oft auch die Wege, auf denen Nachwuchs lernt: Einstiegsstellen, Ausbildung, Mitarbeit an echten Fällen. Zugleich schrumpft die Zahl der Erwerbspersonen. Behandeln Sie Abbau und Nachwuchs deshalb in einer Entscheidung, nicht in zwei. Legen Sie eine Mindestzahl an Einstiegs- und Ausbildungsplätzen fest, die auch in schwachen Quartalen gilt. Und sagen Sie Ihrem Team offen, was sich ändert und was nicht. Frage für diese Woche: Welche Fähigkeit fehlt Ihrem Bereich in drei Jahren, wenn Sie heute niemanden mehr ausbilden?",
-    "kapitel": "Kapitel 23 (Veränderung, die nicht im Sand verläuft) und Kapitel 6 (Wer sitzt am Tisch)",
-    "quelle": "ifo Institut, Beschäftigungsbarometer Dezember 2026, 21.12.2026"
+    "titel": "Weniger Einstiegsstellen heute, weniger Führungskräfte morgen",
+    "befund": "Die Zahl der Stellenanzeigen für Berufseinsteiger in Deutschland ist laut Indeed binnen eines Jahres um 22,7 Prozent gesunken und liegt bei rund der Hälfte des Niveaus von 2019. Zugleich sind laut KfW-ifo-Mittelstandsbarometer im Dezember die Beschäftigungserwartungen im Mittelstand und bei Großunternehmen gesunken, obwohl das Geschäftsklima leicht auf −7,2 Punkte stieg.",
+    "fuehrungsimplikation": "Wer heute keine Einsteiger aufnimmt, dem fehlen in einigen Jahren die erfahrenen Fachkräfte und Führungskräfte. Der Rückgang fällt im Alltag kaum auf, denn niemand wird entlassen, es kommt nur niemand nach. Machen Sie die Zahl der Einstiegsstellen deshalb zu einer Führungsentscheidung und nicht zu einem Rest im Budget. Legen Sie fest, wie viele Einsteiger Ihr Bereich 2027 mindestens aufnimmt und wer sie begleitet. Frage für die Feiertage: Wer in Ihrem Team könnte in fünf Jahren Ihre Rolle übernehmen, und was lernt diese Person heute dafür?",
+    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 21 (Warum gute Teams keine Zufälle sind)",
+    "quelle": "Indeed, Arbeitsmarkt-Trends 2027, 11.12.2026; KfW Research, KfW-ifo-Mittelstandsbarometer, 22.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 64,
-      "delta": 1,
+      "wert": 63,
+      "delta": -1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "OECD, Geschäftsklima Industrie, Nov. 2026",
-      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau (Oktober −7,5). Neu: Das ifo-Beschäftigungsbarometer fiel im Dezember auf 93,4 Punkte, der Stellenabbau dürfte Anfang 2027 weitergehen. Die Erholung trägt also noch nicht. Für Führung heißt das: Planen Sie Personalentscheidungen für das erste Quartal mit festem Haltepunkt und prüfen Sie bei jedem Abbau, welche Lernwege mit wegfallen."
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau (Oktober −7,5). Im Mittelstand stieg das Geschäftsklima im Dezember leicht auf −7,2 Punkte, die Personalpläne bleiben aber vorsichtig. Für Führung heißt das: Rechnen Sie im ersten Quartal mit Erholung ohne zusätzliches Personal und verteilen Sie Aufgaben so, dass niemand dauerhaft für zwei arbeitet."
     },
     {
       "name": "Ängstlich",
@@ -30,11 +30,11 @@
     },
     {
       "name": "Nichtlinear",
-      "wert": 58,
-      "delta": 0,
+      "wert": 59,
+      "delta": 1,
       "kurz": "Kleine Ursache, große Wirkung.",
       "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Der US-Kongress hat schärfere Exportregeln für KI-Chips nach China beschlossen; ob der Präsident unterschreibt, ist offen. Für Führung heißt das: Prüfen Sie, welche Lieferanten von US- oder chinesischen Exportregeln abhängen, und halten Sie die Notfallpläne über die Feiertage aktuell."
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Neu: Angriffe auf Handelsschiffe reichen inzwischen bis vor die Küste der Emirate am Golf von Oman. Brent stieg am 22.12. zum fünften Mal in Folge, auf 93,90 Dollar. Für Führung heißt das: Rechnen Sie Energie- und Frachtkosten für 2027 mit Reserve und legen Sie fest, ab welchem Preis Sie nachsteuern."
     },
     {
       "name": "Unbegreiflich",
@@ -47,12 +47,16 @@
   ],
   "quellen": [
     {
-      "titel": "ifo Institut: Unternehmen planen weiteren Stellenabbau (21.12.2026)",
-      "url": "https://www.ifo.de/en/press-release/2026-12-21/companies-germany-plan-more-job-cuts-december-2026"
+      "titel": "Indeed: Arbeitsmarkt-Trends 2027 für Deutschland (11.12.2026)",
+      "url": "https://de.indeed.com/news/releases/arbeitsmarkt-2027-trends-deutschland"
     },
     {
-      "titel": "ABC News: Repräsentantenhaus beschließt Paket zu Chip-Exportkontrollen (21.12.2026)",
-      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      "titel": "KfW Research: KfW-ifo-Mittelstandsbarometer Dezember 2026 (22.12.2026)",
+      "url": "https://www.kfw.de/Über-die-KfW/Newsroom/Aktuelles/News-Details_918144.html"
+    },
+    {
+      "titel": "Global Oil Shock: Brent und Angriffe auf Tanker vor Irak und VAE (22.12.2026)",
+      "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
