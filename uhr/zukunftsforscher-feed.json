@@ -1,24 +1,24 @@
 {
-  "datum": "2026-12-24",
+  "datum": "2026-12-25",
   "index": 70,
   "uhrzeit": "23:42",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "Weniger Einstiegsstellen heute, weniger Führungskräfte morgen",
-    "befund": "Die Zahl der Stellenanzeigen für Berufseinsteiger in Deutschland ist laut Indeed binnen eines Jahres um 22,7 Prozent gesunken und liegt bei rund der Hälfte des Niveaus von 2019. Zugleich sind laut KfW-ifo-Mittelstandsbarometer im Dezember die Beschäftigungserwartungen im Mittelstand und bei Großunternehmen gesunken, obwohl das Geschäftsklima leicht auf −7,2 Punkte stieg.",
-    "fuehrungsimplikation": "Wer heute keine Einsteiger aufnimmt, dem fehlen in einigen Jahren die erfahrenen Fachkräfte und Führungskräfte. Der Rückgang fällt im Alltag kaum auf, denn niemand wird entlassen, es kommt nur niemand nach. Machen Sie die Zahl der Einstiegsstellen deshalb zu einer Führungsentscheidung und nicht zu einem Rest im Budget. Legen Sie fest, wie viele Einsteiger Ihr Bereich 2027 mindestens aufnimmt und wer sie begleitet. Frage für die Feiertage: Wer in Ihrem Team könnte in fünf Jahren Ihre Rolle übernehmen, und was lernt diese Person heute dafür?",
-    "kapitel": "Kapitel 6 (Wer sitzt am Tisch) und Kapitel 21 (Warum gute Teams keine Zufälle sind)",
-    "quelle": "Indeed, Arbeitsmarkt-Trends 2027, 11.12.2026; KfW Research, KfW-ifo-Mittelstandsbarometer, 22.12.2026"
+    "titel": "KI-Agenten entscheiden mit, doch kaum jemand hat sie durchgängig im Griff",
+    "befund": "Laut einer EY-Befragung von 1.754 Führungskräften in 25 Ländern treffen oder genehmigen KI-Agenten bei 41 Prozent der Organisationen wesentliche Entscheidungen. Nur 6 Prozent haben eine durchgängige Kontrollkette, 65 Prozent können einen Agenten sofort stoppen. Eine unabhängige Prüfung von METR zeigt, wie schwer Aufsicht ist: Von 861 simulierten Angriffen blockierten Filter nur rund 15 Prozent.",
+    "fuehrungsimplikation": "Wer Entscheidungen an KI-Agenten abgibt, gibt die Verantwortung dafür nicht ab. Aufsicht ist deshalb keine Aufgabe der IT allein, sondern eine Führungsaufgabe. Legen Sie für jeden Agenten fest, wer für ihn geradesteht und wer ihn jederzeit anhalten darf. Prüfen Sie die Aufsicht, statt ihr zu vertrauen: Spielen Sie einen bewusst fehlerhaften Fall durch und schauen Sie, ob und wann ein Mensch ihn bemerkt. Frage für die Feiertage: Welche Entscheidung in Ihrem Bereich trifft heute schon ein System, ohne dass jemand namentlich dafür zuständig ist?",
+    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
+    "quelle": "EY, Trust in Agentic AI, 03.12.2026; METR, unabhängige Prüfung der Agentenaufsicht bei Anthropic, 22.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
       "wert": 63,
-      "delta": -1,
+      "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "OECD, Geschäftsklima Industrie, Nov. 2026",
-      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau (Oktober −7,5). Im Mittelstand stieg das Geschäftsklima im Dezember leicht auf −7,2 Punkte, die Personalpläne bleiben aber vorsichtig. Für Führung heißt das: Rechnen Sie im ersten Quartal mit Erholung ohne zusätzliches Personal und verteilen Sie Aufgaben so, dass niemand dauerhaft für zwei arbeitet."
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Die Einfuhrpreise lagen im November 11,3 Prozent über dem Vorjahr, nach 12,2 Prozent im Oktober; ohne Energie waren es 5,9 Prozent. Der Druck lässt leicht nach, bleibt aber hoch. Für Führung heißt das: Rechnen Sie Budgets 2027 mit anhaltend hohen Einkaufspreisen und prüfen Sie Verträge mit Preisgleitklauseln."
     },
     {
       "name": "Ängstlich",
@@ -26,37 +26,41 @@
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
       "quelle": "OECD, Verbrauchervertrauen, Okt. 2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund, der das Bild verschiebt, kam nicht hinzu. Für Führung heißt das: Fragen Sie vor dem Jahreswechsel nach, was Ihr Team beschäftigt, und antworten Sie konkret statt beruhigend. Wer sagt, was sicher ist und was offen bleibt, schafft mehr Vertrauen als jede Zuversichtsformel."
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund, der das Bild verschiebt, kam nicht hinzu. Für Führung heißt das: Sagen Sie Ihrem Team offen, was für 2027 feststeht und was noch offen ist. Ehrliche Auskunft, auch über Unbequemes, schafft mehr Vertrauen als Beruhigung."
     },
     {
       "name": "Nichtlinear",
-      "wert": 59,
-      "delta": 1,
+      "wert": 57,
+      "delta": -2,
       "kurz": "Kleine Ursache, große Wirkung.",
       "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Neu: Angriffe auf Handelsschiffe reichen inzwischen bis vor die Küste der Emirate am Golf von Oman. Brent stieg am 22.12. zum fünften Mal in Folge, auf 93,90 Dollar. Für Führung heißt das: Rechnen Sie Energie- und Frachtkosten für 2027 mit Reserve und legen Sie fest, ab welchem Preis Sie nachsteuern."
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Neu und entlastend: In der Ukraine gilt seit dem 23.12. die erste von drei Feiertagswaffenruhen. Nachdem die USA vorerst keine neuen Schritte gegen Iran planen, fiel Brent am 23.12. um 3,5 Prozent auf 90,65 Dollar. Für Führung heißt das: Planen Sie Energiekosten mit Spannen statt mit einem Punktwert."
     },
     {
       "name": "Unbegreiflich",
-      "wert": 88,
-      "delta": 0,
+      "wert": 89,
+      "delta": 1,
       "kurz": "Entzieht sich der Erklärung.",
       "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
-      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund, der das Bild klar verschiebt, kam nicht hinzu. Für Führung heißt das: Planen Sie 2027 in Szenarien statt mit einer einzigen Zahl. Legen Sie fest, bei welchem Signal Sie den Plan ändern und wer das entscheidet."
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Neu: Eine unabhängige Prüfung zeigt, dass die Aufsicht über KI-Agenten selbst bei einem führenden KI-Anbieter gut gemachte Regelverstöße kaum erkennt. Für Führung heißt das: Wo Systeme mitentscheiden, braucht es klare Zuständigkeiten und regelmäßige Tests der Kontrolle."
     }
   ],
   "quellen": [
     {
-      "titel": "Indeed: Arbeitsmarkt-Trends 2027 für Deutschland (11.12.2026)",
-      "url": "https://de.indeed.com/news/releases/arbeitsmarkt-2027-trends-deutschland"
+      "titel": "EY: Trust in Agentic AI – Umfrage zu Kontrollen von KI-Agenten (03.12.2026)",
+      "url": "https://www.prnewswire.com/il/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957206.html"
     },
     {
-      "titel": "KfW Research: KfW-ifo-Mittelstandsbarometer Dezember 2026 (22.12.2026)",
-      "url": "https://www.kfw.de/Über-die-KfW/Newsroom/Aktuelles/News-Details_918144.html"
+      "titel": "METR: Independent Assessment of Anthropic's Agent Control and Monitoring Systems (22.12.2026)",
+      "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
     },
     {
-      "titel": "Global Oil Shock: Brent und Angriffe auf Tanker vor Irak und VAE (22.12.2026)",
-      "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+      "titel": "Destatis: Importpreise im November 2026 (23.12.2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html"
+    },
+    {
+      "titel": "Anadolu: Waffenruhe zwischen Russland und Ukraine in Kraft (24.12.2026)",
+      "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
