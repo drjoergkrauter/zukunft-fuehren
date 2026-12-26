@@ -1,24 +1,24 @@
 {
-  "datum": "2026-12-25",
+  "datum": "2026-12-26",
   "index": 70,
   "uhrzeit": "23:42",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "KI-Agenten entscheiden mit, doch kaum jemand hat sie durchgängig im Griff",
-    "befund": "Laut einer EY-Befragung von 1.754 Führungskräften in 25 Ländern treffen oder genehmigen KI-Agenten bei 41 Prozent der Organisationen wesentliche Entscheidungen. Nur 6 Prozent haben eine durchgängige Kontrollkette, 65 Prozent können einen Agenten sofort stoppen. Eine unabhängige Prüfung von METR zeigt, wie schwer Aufsicht ist: Von 861 simulierten Angriffen blockierten Filter nur rund 15 Prozent.",
-    "fuehrungsimplikation": "Wer Entscheidungen an KI-Agenten abgibt, gibt die Verantwortung dafür nicht ab. Aufsicht ist deshalb keine Aufgabe der IT allein, sondern eine Führungsaufgabe. Legen Sie für jeden Agenten fest, wer für ihn geradesteht und wer ihn jederzeit anhalten darf. Prüfen Sie die Aufsicht, statt ihr zu vertrauen: Spielen Sie einen bewusst fehlerhaften Fall durch und schauen Sie, ob und wann ein Mensch ihn bemerkt. Frage für die Feiertage: Welche Entscheidung in Ihrem Bereich trifft heute schon ein System, ohne dass jemand namentlich dafür zuständig ist?",
-    "kapitel": "Kapitel 5 (KI ist Kollege, nicht Werkzeug) und Kapitel 14 (KI verlangt eine neue Kompetenz)",
-    "quelle": "EY, Trust in Agentic AI, 03.12.2026; METR, unabhängige Prüfung der Agentenaufsicht bei Anthropic, 22.12.2026"
+    "titel": "Die Führungsreserve schmilzt: Nur 12 Prozent sehen genug Nachwuchs für Führungsrollen",
+    "befund": "Laut DDI-Befragung von 11.395 Führungskräften und 2.519 Personalverantwortlichen in über 50 Ländern sehen nur 12 Prozent eine starke Führungsreserve, 2024 waren es 20 Prozent. Nur 45 Prozent der kritischen Führungsrollen lassen sich intern besetzen. Zugleich halten 65 Prozent der Vorstände die Führung im Haus für gut, aber nur 24 Prozent der Beschäftigten ohne Führungsrolle.",
+    "fuehrungsimplikation": "Nachfolge ist kein Personalthema für später, sondern ein Risiko von heute. Wer Führungsrollen nicht intern besetzen kann, kauft teuer zu oder befördert zu früh. Benennen Sie für jede kritische Rolle zwei interne Kandidatinnen oder Kandidaten und öffnen Sie Entwicklung über die Talentlisten hinaus: Laut DDI sank der Zugang zu Führungstraining dort seit 2024 um 16 Punkte. Und nehmen Sie den Abstand im Urteil ernst: Lassen Sie Ihr Team dieselben Fragen zur Führung beantworten wie die Führungsrunde, und sprechen Sie offen über die Unterschiede.",
+    "kapitel": "Kapitel 9 (Was Ihrer Führung fehlt) und Kapitel 12 (Authentizität ist überschätzt, Glaubwürdigkeit nicht)",
+    "quelle": "DDI, Global Leadership Forecast 2027, 08.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 63,
-      "delta": 0,
+      "wert": 62,
+      "delta": -1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "OECD, Geschäftsklima Industrie, Nov. 2026",
-      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Die Einfuhrpreise lagen im November 11,3 Prozent über dem Vorjahr, nach 12,2 Prozent im Oktober; ohne Energie waren es 5,9 Prozent. Der Druck lässt leicht nach, bleibt aber hoch. Für Führung heißt das: Rechnen Sie Budgets 2027 mit anhaltend hohen Einkaufspreisen und prüfen Sie Verträge mit Preisgleitklauseln."
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Neu und entlastend: Die USA und China verlängern ihre Zollpause um sechs Monate bis zum 10. Juli 2027; Seltene Erden werden weiter geliefert. Offen bleibt ein neues US-Gesetz zu Chip-Exportkontrollen. Für Führung heißt das: Nutzen Sie das halbe Jahr, um Zweitquellen für kritische Materialien vertraglich zu sichern."
     },
     {
       "name": "Ängstlich",
@@ -26,41 +26,33 @@
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
       "quelle": "OECD, Verbrauchervertrauen, Okt. 2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund, der das Bild verschiebt, kam nicht hinzu. Für Führung heißt das: Sagen Sie Ihrem Team offen, was für 2027 feststeht und was noch offen ist. Ehrliche Auskunft, auch über Unbequemes, schafft mehr Vertrauen als Beruhigung."
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund, der das Bild verschiebt, kam nicht hinzu. Für Führung heißt das: Teams kommen vorsichtig aus den Feiertagen. Sagen Sie offen, was für 2027 feststeht und was noch offen ist; ehrliche Auskunft schafft mehr Vertrauen als große Versprechen."
     },
     {
       "name": "Nichtlinear",
-      "wert": 57,
-      "delta": -2,
+      "wert": 58,
+      "delta": 1,
       "kurz": "Kleine Ursache, große Wirkung.",
       "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Neu und entlastend: In der Ukraine gilt seit dem 23.12. die erste von drei Feiertagswaffenruhen. Nachdem die USA vorerst keine neuen Schritte gegen Iran planen, fiel Brent am 23.12. um 3,5 Prozent auf 90,65 Dollar. Für Führung heißt das: Planen Sie Energiekosten mit Spannen statt mit einem Punktwert."
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Ein neues Signal kam nicht hinzu; die Entlastung durch die Feiertagswaffenruhe in der Ukraine wirkt nur noch abgeschwächt nach. Für Führung heißt das: Planen Sie Energie- und Frachtkosten weiter mit Spannen statt mit einem Punktwert."
     },
     {
       "name": "Unbegreiflich",
-      "wert": 89,
-      "delta": 1,
+      "wert": 88,
+      "delta": -1,
       "kurz": "Entzieht sich der Erklärung.",
       "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
-      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Neu: Eine unabhängige Prüfung zeigt, dass die Aufsicht über KI-Agenten selbst bei einem führenden KI-Anbieter gut gemachte Regelverstöße kaum erkennt. Für Führung heißt das: Wo Systeme mitentscheiden, braucht es klare Zuständigkeiten und regelmäßige Tests der Kontrolle."
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund kam nicht hinzu. Für Führung heißt das: Wo Systeme mitentscheiden, braucht es klare Zuständigkeiten und regelmäßige Tests der Kontrolle."
     }
   ],
   "quellen": [
     {
-      "titel": "EY: Trust in Agentic AI – Umfrage zu Kontrollen von KI-Agenten (03.12.2026)",
-      "url": "https://www.prnewswire.com/il/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957206.html"
+      "titel": "DDI: Global Leadership Forecast 2027 – Führungsreserve (08.12.2026)",
+      "url": "https://www.ddi.com/about/media/global-leadership-forecast-2027-leadership-pipeline"
     },
     {
-      "titel": "METR: Independent Assessment of Anthropic's Agent Control and Monitoring Systems (22.12.2026)",
-      "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
-    },
-    {
-      "titel": "Destatis: Importpreise im November 2026 (23.12.2026)",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html"
-    },
-    {
-      "titel": "Anadolu: Waffenruhe zwischen Russland und Ukraine in Kraft (24.12.2026)",
-      "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217"
+      "titel": "Euronews: USA und China verlängern Zollpause bis Juli 2027 (24.12.2026)",
+      "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
