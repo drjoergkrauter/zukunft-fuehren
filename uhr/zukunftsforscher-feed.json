@@ -1,32 +1,32 @@
 {
-  "datum": "2026-12-27",
+  "datum": "2026-12-28",
   "index": 70,
   "uhrzeit": "23:42",
   "trend": "stabil",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "Jobangst auf Höchststand seit 2009: Fast jeder Fünfte hält den eigenen Arbeitsplatz für unsicher",
-    "befund": "Laut einer EY-Umfrage unter gut 1.000 Erwachsenen in Deutschland halten 19 Prozent ihren Arbeitsplatz für eher oder sehr unsicher, so viele wie seit 2009 nicht; vor einem Jahr waren es 16 Prozent. 55 Prozent blicken pessimistisch auf 2027. Am größten ist die Unsicherheit bei den unter 35-Jährigen.",
-    "fuehrungsimplikation": "Unsicherheit verschwindet nicht, wenn Führung schweigt; die Lücke füllen Gerüchte. Sagen Sie in der ersten Januarwoche, was für 2027 entschieden ist, was offen ist und wann Sie wieder informieren. Auch „noch nicht entschieden“ ist eine Auskunft, wenn ein Termin dabeisteht. Achten Sie besonders auf Jüngere: Wer sich unsicher fühlt, meidet Risiken und spricht Fehler seltener an. Was nach Bindung aussieht, ist oft nur Vorsicht. Wo KI Aufgaben verändert, erklären Sie früh, wie sich Rollen wandeln: Laut Bain hat erst jedes elfte Großunternehmen seine Organisation umfassend darauf umgebaut.",
-    "kapitel": "Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff) und Kapitel 12 (Authentizität ist überschätzt, Glaubwürdigkeit nicht)",
-    "quelle": "EY-Verbraucherumfrage, 24.12.2026"
+    "titel": "Mehr Geschäft, weniger Stellen: Mehrheit der Wirtschaftsverbände erwartet für 2027 Personalabbau",
+    "befund": "Laut IW-Verbandsumfrage erwarten 24 von 50 Wirtschaftsverbänden 2027 mehr Produktion, nur 9 weniger. Zugleich rechnen 28 mit weniger Beschäftigten, vor einem Jahr waren es 22 von 46. Nur 7 Verbände erwarten höhere Investitionen, 16 niedrigere. Abbau droht vor allem in Autoindustrie, Chemie, Teilen der Metallindustrie, Handel und Handwerk.",
+    "fuehrungsimplikation": "Viele Belegschaften erleben 2027 zwei Botschaften zugleich: Die Aufträge ziehen an, und trotzdem fallen Stellen weg. Wer nur eine davon ausspricht, verliert Glaubwürdigkeit, sobald die andere sichtbar wird. Formulieren Sie für die erste Januarwoche einen Satz, wie Auftragslage und Personalplanung zusammenpassen, und sagen Sie ihn überall gleich. Wo Stellen entfallen, organisieren Sie Übergänge statt nur Abbau: mit Weiterbildung, Nachbarbetrieben und der Arbeitsagentur. Und benennen Sie, wo bei schlankeren Strukturen künftig Führung gelernt wird.",
+    "kapitel": "Kapitel 12 (Authentizität ist überschätzt, Glaubwürdigkeit nicht) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
+    "quelle": "IW-Verbandsumfrage, 28.12.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
       "wert": 63,
-      "delta": 1,
+      "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "OECD, Geschäftsklima Industrie, Nov. 2026",
-      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Die Entlastung durch die verlängerte Zollpause zwischen den USA und China bis Juli 2027 wirkt nur noch abgeschwächt nach; das angekündigte US-Gesetz zu Chip-Exportkontrollen ist weiter nicht in Kraft. Für Führung heißt das: Nutzen Sie die Ruhe, um Zweitquellen für kritische Vorprodukte zu sichern."
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Neu: Die Wirtschaftsverbände erwarten für 2027 überwiegend mehr Produktion, aber weniger Investitionen und weniger Beschäftigte. Beides gleicht sich in der Deutung aus. Für Führung heißt das: Ein Aufschwung auf schmaler Basis trägt nur, solange Kosten und Investitionen mithalten."
     },
     {
       "name": "Ängstlich",
-      "wert": 72,
-      "delta": 1,
+      "wert": 71,
+      "delta": -1,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
       "quelle": "OECD, Verbrauchervertrauen, Okt. 2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Neu und belastend: 19 Prozent der Erwachsenen halten ihren Arbeitsplatz für unsicher, der höchste Wert seit 2009; besonders Jüngere sind besorgt. Für Führung heißt das: Aus Konjunktursorge wird Jobangst. Geben Sie früh Auskunft über die Pläne für 2027, auch über das, was noch offen ist."
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Die zuletzt gemeldete Jobangst wirkt abgeschwächt nach; ein neuer Befund kam nicht hinzu. Andere Umfragen zeigen ein geteiltes Bild: Sorgen sitzen dort am tiefsten, wo finanzielle Reserven fehlen. Für Führung heißt das: Sprechen Sie Unsicherheit offen an, besonders bei Beschäftigten mit geringem Einkommen und bei Jüngeren."
     },
     {
       "name": "Nichtlinear",
@@ -34,7 +34,7 @@
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
       "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Ein neues, bestätigtes Signal kam nicht hinzu; Meldungen über Minentreffer an Tankern im Golf sind unabhängig nicht bestätigt. Für Führung heißt das: Planen Sie Fracht- und Energiekosten weiter mit Spannen statt mit einem Punktwert."
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel mit 18,8 Punkten wenig über dem Normalniveau. Die Lage am Golf bleibt angespannt, neue Minentreffer an Tankern sind aber unabhängig nicht bestätigt, und der Ölpreis ist ruhig. Für Führung heißt das: Planen Sie Fracht- und Energiekosten weiter mit Spannen statt mit einem Punktwert."
     },
     {
       "name": "Unbegreiflich",
@@ -42,21 +42,21 @@
       "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
       "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
-      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund kam nicht hinzu. Für Führung heißt das: Wo KI Ergebnisse liefert, muss jemand sie beurteilen können. Sorgen Sie dafür, dass Nachwuchs Kernaufgaben auch ohne KI beherrscht."
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund kam nicht hinzu. Für Führung heißt das: KI-Werkzeuge allein heben die Produktivität von Teams nicht. Bauen Sie zuerst einen Ablauf um und messen Sie vorher und nachher Qualität und Durchlaufzeit."
     }
   ],
   "quellen": [
     {
-      "titel": "EY-Verbraucherumfrage: Arbeitsplatzsorgen auf Höchststand seit 2009 (dts, 24.12.2026)",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70462752-umfrage-mehrheit-blickt-pessimistisch-auf-2027-003.htm"
+      "titel": "IW Köln: Verbände rechnen mit besseren Geschäften, aber weniger Jobs (28.12.2026)",
+      "url": "https://www.iwkoeln.de/presse/pressemitteilungen/michael-groemling-konjunktur-verbaende-rechnen-mit-besseren-geschaeften-aber-weniger-jobs.html"
     },
     {
-      "titel": "Bain & Company: Survey on AI and the Workforce (16.12.2026)",
-      "url": "https://www.bain.com/about/media-center/press-releases/2026/po-survey-on-ai-and-the-workforce/"
+      "titel": "IW-Report 57/2026: Zuversicht, aber nicht für den Arbeitsmarkt (28.12.2026)",
+      "url": "https://www.iwkoeln.de/studien/michael-groemling-zuversicht-aber-nicht-fuer-den-arbeitsmarkt.html"
     },
     {
-      "titel": "Euronews: USA und China verlängern Zollpause bis Juli 2027 (24.12.2026)",
-      "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+      "titel": "Gulf News: Lage am Golf und im Jemen (27.12.2026)",
+      "url": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
