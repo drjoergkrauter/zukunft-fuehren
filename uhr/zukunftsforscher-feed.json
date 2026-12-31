@@ -1,32 +1,32 @@
 {
-  "datum": "2026-12-30",
-  "index": 71,
-  "uhrzeit": "23:43",
-  "trend": "steigend",
+  "datum": "2026-12-31",
+  "index": 70,
+  "uhrzeit": "23:42",
+  "trend": "fallend",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "60 % der Firmen in Deutschland erwarten Stellenabbau durch KI – nur 11 % haben die Arbeit neu gestaltet",
-    "befund": "Laut Deloitte-Studie (150 Führungskräfte in Deutschland, Dez. 2026) rechnen 60 % binnen zwölf Monaten mit weniger Vollzeitstellen durch KI, weltweit 36 %. Nur 11 % haben Stellen umfassend neu gestaltet. 32 % sehen den Ertrag unter den Erwartungen (weltweit 19 %), nur 39 % messen die Produktivität.",
-    "fuehrungsimplikation": "Hier fehlt Führungsarbeit, nicht Technik. Wer Stellen streicht, ohne Aufgaben neu zu ordnen und den Nutzen zu messen, kürzt auf Verdacht und muss später teuer nachbesetzen. Legen Sie für jedes KI-Vorhaben mit Stellenwirkung zuerst fest, welche Aufgaben sich ändern und woran Sie den Nutzen messen. Sprechen Sie mit Ihrem Team über KI und Stellen, bevor Pläne durchsickern, und sagen Sie offen, was noch nicht entschieden ist.",
-    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 23 (Veränderung, die nicht im Sand verläuft)",
-    "quelle": "Deloitte, KI-Studie Deutschland, 16.12.2026"
+    "titel": "Teamleitungen sind häufiger ausgebrannt als ihre Teams – konkrete Rückmeldung halbiert das Risiko",
+    "befund": "Laut Gallup (21.648 US-Beschäftigte, August 2026) fühlen sich 32 % der Teamleitungen häufig ausgebrannt, bei Beschäftigten ohne Führungsaufgabe 27 %. Wer in der Vorwoche eine hilfreiche Rückmeldung bekam, ist zu 15 % betroffen, sonst zu 32 %. Der Zusammenhang belegt keine Ursache.",
+    "fuehrungsimplikation": "Erschöpfung beginnt oft eine Ebene höher, als man sucht: Überlastete Teamleitungen geben weniger Rückmeldung, und ihre Teams ermüden mit. Diese Kette lässt sich günstig unterbrechen. Geben Sie im Januar jedem Teammitglied einmal pro Woche eine kurze, konkrete Rückmeldung zu seiner Arbeit, und holen Sie sich selbst ebenso regelmäßig eine. Fragen Sie nach acht Wochen nach, was sich verändert hat. Gerade wenn der Arbeitsmarkt stockt und Stellen intern besetzt werden, tragen die Menschen, die schon da sind.",
+    "kapitel": "Kapitel 16 (Woher Sie Ihre Kraft nehmen) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
+    "quelle": "Gallup, Workforce-Studie, 30.11.2026"
   },
   "bani": [
     {
       "name": "Brüchig",
-      "wert": 64,
-      "delta": 1,
+      "wert": 63,
+      "delta": -1,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "OECD, Geschäftsklima Industrie, Nov. 2026",
-      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Neu: 10.737 Inhaber suchten 2025 über die Kammern eine Nachfolge, 11 % mehr als im Vorjahr, aber nur 4.142 Interessenten; 29 % erwägen die Schließung. Für Führung heißt das: Bauen Sie eine zweite Führungsebene auf, die den Betrieb auch ohne Sie trägt."
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Das IAB-Arbeitsmarktbarometer fiel im Dezember auf 99,6 Punkte und bestätigt die schwachen Beschäftigungspläne der Vorwoche; neu ist das nicht. Für Führung heißt das: Besetzen Sie Stellen zuerst intern und rechnen Sie Investitionen mit dem heutigen Zins."
     },
     {
       "name": "Ängstlich",
       "wert": 71,
-      "delta": -1,
+      "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
       "quelle": "OECD, Verbrauchervertrauen, Okt. 2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund kam nicht hinzu, der Impuls der Vortage klingt ab. Für Führung heißt das: Verlässlichkeit im Team zählt mehr, wenn die Politik wenig Planungssicherheit gibt."
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund für Deutschland kam nicht hinzu. Für Führung heißt das: Wer sich um seine Stelle sorgt, wagt weniger; regelmäßige, konkrete Rückmeldung gibt Halt."
     },
     {
       "name": "Nichtlinear",
@@ -34,25 +34,25 @@
       "delta": 0,
       "kurz": "Kleine Ursache, große Wirkung.",
       "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel wenig über dem Normalniveau. Neue Spannungen zwischen den USA, Kuba und Iran haben die Märkte bisher kaum bewegt, der Ölpreis gab leicht nach. Für Führung heißt das: Ruhige Märkte sind keine Entwarnung; halten Sie einen Notfallplan für Energie und Fracht bereit."
+      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel wenig über dem Normalniveau. Der Ölpreis gab weiter nach, obwohl Washington über neue Schritte gegen Iran berät. Für Führung heißt das: Ruhige Märkte preisen Risiken kaum ein; halten Sie Ihren Notfallplan für Energie und Fracht aktuell."
     },
     {
       "name": "Unbegreiflich",
-      "wert": 89,
-      "delta": 1,
+      "wert": 88,
+      "delta": -1,
       "kurz": "Entzieht sich der Erklärung.",
       "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
-      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Neu: Viele Firmen erwarten Stellenabbau durch KI, messen den Nutzen aber kaum. Für Führung heißt das: Entscheiden Sie über Stellen erst, wenn klar ist, welche Aufgaben sich ändern."
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund kam nicht hinzu, der Impuls der Vortage klingt ab. Für Führung heißt das: Planen Sie 2027 in Szenarien statt mit einer einzigen Annahme."
     }
   ],
   "quellen": [
     {
-      "titel": "Deloitte: KI-Studie Deutschland (16.12.2026)",
-      "url": "https://www.deloitte.com/de/de/Industries/technology/research/ki-studie.html"
+      "titel": "Gallup: More Than 1 in 4 U.S. Workers Report Frequent Burnout (30.11.2026)",
+      "url": "https://www.gallup.com/workplace/716780/workers-report-frequent-burnout.aspx"
     },
     {
-      "titel": "DIHK: Report Unternehmensnachfolge 2026 (14.12.2026)",
-      "url": "https://www.dihk.de/de/newsroom/adrian-das-lagebild-aus-den-ihk-nachfolgeberatungen-macht-mir-grosse-sorgen--195046"
+      "titel": "IAB: Arbeitsmarktbarometer – Keine Trendwende in Sicht (30.12.2026)",
+      "url": "https://iab.de/presseinfo/iab-arbeitsmarktbarometer-keine-trendwende-in-sicht/"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
