@@ -1,24 +1,24 @@
 {
-  "datum": "2026-12-31",
-  "index": 70,
-  "uhrzeit": "23:42",
-  "trend": "fallend",
+  "datum": "2027-01-02",
+  "index": 71,
+  "uhrzeit": "23:43",
+  "trend": "steigend",
   "hinweis": "Die Zukunft-führen-Uhr ist ein Deutungsinstrument mit festem Maßstab. Sie verbindet vier öffentliche Indikatoren mit der täglichen Auswertung der Zukunftsforschung. 30 vor 12 entspricht dem Durchschnitt der Jahre 2015–2019, 6 vor 12 der schwersten Krisenphase der Jahre 2015–2024. Neuer Maßstab seit 14.12.2026.",
   "leitsignal": {
-    "titel": "Teamleitungen sind häufiger ausgebrannt als ihre Teams – konkrete Rückmeldung halbiert das Risiko",
-    "befund": "Laut Gallup (21.648 US-Beschäftigte, August 2026) fühlen sich 32 % der Teamleitungen häufig ausgebrannt, bei Beschäftigten ohne Führungsaufgabe 27 %. Wer in der Vorwoche eine hilfreiche Rückmeldung bekam, ist zu 15 % betroffen, sonst zu 32 %. Der Zusammenhang belegt keine Ursache.",
-    "fuehrungsimplikation": "Erschöpfung beginnt oft eine Ebene höher, als man sucht: Überlastete Teamleitungen geben weniger Rückmeldung, und ihre Teams ermüden mit. Diese Kette lässt sich günstig unterbrechen. Geben Sie im Januar jedem Teammitglied einmal pro Woche eine kurze, konkrete Rückmeldung zu seiner Arbeit, und holen Sie sich selbst ebenso regelmäßig eine. Fragen Sie nach acht Wochen nach, was sich verändert hat. Gerade wenn der Arbeitsmarkt stockt und Stellen intern besetzt werden, tragen die Menschen, die schon da sind.",
-    "kapitel": "Kapitel 16 (Woher Sie Ihre Kraft nehmen) und Kapitel 19 (Psychologische Sicherheit, ohne Schaumstoff)",
-    "quelle": "Gallup, Workforce-Studie, 30.11.2026"
+    "titel": "Wer haftet, wenn KI irrt? Je selbstständiger die Technik, desto weniger fühlt sich jemand zuständig",
+    "befund": "In einem Experiment von Atlassian (984 US-Wissensarbeiter, November 2026) erhielten Beschäftigte für denselben Fehler ohne KI 70 von 100 Schuldpunkten, mit Chatbot 51, mit selbstständigem KI-Agenten 39. Nur 41 % der KI-Nutzer kennen die Verantwortungsregeln ihres Arbeitgebers. Laut Wharton/GBK (1.007 Manager) sehen 28 % das Risikoteam in der Pflicht, 26 % die Führungskraft, 25 % die Beschäftigten.",
+    "fuehrungsimplikation": "Mit jedem KI-Agenten wächst die Gefahr, dass Verantwortung zwischen Mensch, Technik und Stabsstelle verschwindet, genau dort, wo Kontrolle steigen müsste. Legen Sie im ersten Quartal für jeden KI-Einsatz mit Außenwirkung schriftlich fest: Wer prüft, wer gibt frei, wer steht für Fehler gerade? Besprechen Sie die Regel im Team und fragen Sie nach einigen Wochen nach, ob sie bekannt ist. Werten Sie Fehler offen aus, ohne die Zuständigkeit aufzulösen: Wer freigibt, verantwortet das Ergebnis, mit oder ohne KI.",
+    "kapitel": "Kapitel 14 (KI verlangt eine neue Kompetenz) und Kapitel 20 (Führung, die man teilt)",
+    "quelle": "Atlassian, Blame-Game-Experiment, 08.12.2026; Wharton/GBK via Fortune, 01.01.2027"
   },
   "bani": [
     {
       "name": "Brüchig",
       "wert": 63,
-      "delta": -1,
+      "delta": 0,
       "kurz": "Wirkt stabil, bricht plötzlich.",
       "quelle": "OECD, Geschäftsklima Industrie, Nov. 2026",
-      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Das IAB-Arbeitsmarktbarometer fiel im Dezember auf 99,6 Punkte und bestätigt die schwachen Beschäftigungspläne der Vorwoche; neu ist das nicht. Für Führung heißt das: Besetzen Sie Stellen zuerst intern und rechnen Sie Investitionen mit dem heutigen Zins."
+      "befund": "Leicht erhöht. Das Geschäftsklima der Industrie lag im November mit einem Saldo von −9,1 unter dem Normalniveau. Die neuen Angriffe am Golf treffen Energie und Fracht; wie stark die Industrie das spürt, zeigt sich erst in den kommenden Wochen. Für Führung heißt das: Rechnen Sie das Budget mit einem Ölpreis von 95 und von 120 USD und legen Sie vorab fest, was ab welchem Preis gestoppt wird."
     },
     {
       "name": "Ängstlich",
@@ -26,33 +26,41 @@
       "delta": 0,
       "kurz": "Wahrgenommene Bedrohung, Vertrauensverlust.",
       "quelle": "OECD, Verbrauchervertrauen, Okt. 2026",
-      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund für Deutschland kam nicht hinzu. Für Führung heißt das: Wer sich um seine Stelle sorgt, wagt weniger; regelmäßige, konkrete Rückmeldung gibt Halt."
+      "befund": "Hoch. Das Verbrauchervertrauen liegt mit −14,5 (Oktober) deutlich unter dem Normalniveau. Ein neuer Befund für Deutschland kam nicht hinzu. Für Führung heißt das: Wenn Krieg und Preise die Nachrichten bestimmen, sagen Sie Ihrer Belegschaft früh, was die Lage für Ihr Unternehmen bedeutet und was noch offen ist."
     },
     {
       "name": "Nichtlinear",
-      "wert": 58,
-      "delta": 0,
+      "wert": 60,
+      "delta": 2,
       "kurz": "Kleine Ursache, große Wirkung.",
       "quelle": "VIX (CBOE), Monatsmittel Nov. 2026",
-      "befund": "Leicht erhöht. Die erwartete Schwankungsbreite an den Aktienmärkten liegt im Dreimonatsmittel wenig über dem Normalniveau. Der Ölpreis gab weiter nach, obwohl Washington über neue Schritte gegen Iran berät. Für Führung heißt das: Ruhige Märkte preisen Risiken kaum ein; halten Sie Ihren Notfallplan für Energie und Fracht aktuell."
+      "befund": "Leicht erhöht, steigend. Die USA und Israel greifen Iran seit dem 2. Januar wieder an, Iran beschießt Israel und mehrere Golfstaaten. Das US-Militär hat den Geleitschutz in der Straße von Hormus ausgesetzt, Katar seine Flüssiggashäfen geräumt. Brent schloss 2026 bei 90,33 USD. Der Volatilitätsindex liegt wenig über dem Normalniveau. Für Führung heißt das: Erreichen Sie alle Beschäftigten in der Region und prüfen Sie Lieferwege über den Golf."
     },
     {
       "name": "Unbegreiflich",
       "wert": 88,
-      "delta": -1,
+      "delta": 0,
       "kurz": "Entzieht sich der Erklärung.",
       "quelle": "Economic Policy Uncertainty Index Deutschland, Nov. 2026",
-      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund kam nicht hinzu, der Impuls der Vortage klingt ab. Für Führung heißt das: Planen Sie 2027 in Szenarien statt mit einer einzigen Annahme."
+      "befund": "Sehr hoch. Der Index für wirtschaftspolitische Unsicherheit in Deutschland lag im November bei rund 900 Punkten, fast fünfmal so hoch wie im Mittel 2015–2019. Ein neuer Befund für Deutschland kam nicht hinzu. Für Führung heißt das: Planen Sie 2027 in Szenarien statt mit einer einzigen Annahme und trennen Sie öffentliche Aussagen von beobachtbaren Handlungen."
     }
   ],
   "quellen": [
     {
-      "titel": "Gallup: More Than 1 in 4 U.S. Workers Report Frequent Burnout (30.11.2026)",
-      "url": "https://www.gallup.com/workplace/716780/workers-report-frequent-burnout.aspx"
+      "titel": "Atlassian: AI is making mistakes at work. No one’s sure who is on the hook (08.12.2026)",
+      "url": "https://atlassian.com/blog/ai-at-work/ai-is-making-mistakes-at-work-no-ones-sure-who-is-on-the-hook"
     },
     {
-      "titel": "IAB: Arbeitsmarktbarometer – Keine Trendwende in Sicht (30.12.2026)",
-      "url": "https://iab.de/presseinfo/iab-arbeitsmarktbarometer-keine-trendwende-in-sicht/"
+      "titel": "Fortune via Allwork.Space: Who takes the blame when AI goes wrong at work (01.01.2027)",
+      "url": "https://allwork.space/2027/01/the-biggest-ai-challenge-of-2027-may-be-deciding-who-takes-the-blame-when-things-go-wrong-at-work"
+    },
+    {
+      "titel": "Reuters via TimesLive: Renewed attacks on Iran put fresh upward pressure on oil prices (02.01.2027)",
+      "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
+    },
+    {
+      "titel": "Dawn: War returns to Iran with Israel, US strikes (02.01.2027)",
+      "url": "https://www.dawn.com/news/1976395/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency"
     },
     {
       "titel": "OECD via FRED: Geschäftsklima Industrie Deutschland (BSCICP02DEM460S)",
